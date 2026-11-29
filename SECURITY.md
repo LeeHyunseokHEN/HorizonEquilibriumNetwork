@@ -7,8 +7,7 @@
 Use the private channel described in the
 [Security Vulnerability Disclosure Statement](security.html) instead.
 
-<!-- TODO: replace with the live private reporting address before publishing. -->
-Private contact: _to be announced_
+Private contact: **achievedevelopdecision@proton.me**
 
 Please include, as far as possible:
 

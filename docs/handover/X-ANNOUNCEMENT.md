@@ -1,6 +1,6 @@
 # X 发布文案（文档公开 / 源码私下移交）
 
-> 发布前替换：`[站点链接]`、`[文档仓库]`、`[安全邮箱]`。
+> 发布前替换：`[站点链接]`、`[文档仓库]`、`achievedevelopdecision@proton.me`。
 > **本项目只公开文档，协议源码不公开。** 不要使用 "open source" / "已开源" 这类表述。
 
 ## 发布前检查
@@ -63,7 +63,7 @@ Details: [文档仓库]
 ## 置顶回复（发布后）
 
 > Status: testnet / pre-audit. Whitepaper v2.3: [站点链接]
-> Security reports: [安全邮箱] — please do not post exploit details in public replies.
+> Security reports: achievedevelopdecision@proton.me — please do not post exploit details in public replies.
 > Lead maintainer role & scope: [文档仓库]
 
 ---

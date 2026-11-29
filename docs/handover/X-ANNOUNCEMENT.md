@@ -15,26 +15,21 @@
 
 ## 主帖（English，≤280 字符）
 
-> HEN (Horizon Equilibrium Network) — public documentation is live.
+> HEN is public: a PoW chain designed to balance security budget, supply and governance over 10+ years — no team reserve, no issuance privileges, no post-genesis control.
 >
-> A PoW chain built to balance security budget, supply and governance over 10+ years: no team reserve, no issuance privileges, no control after genesis.
+> Docs: [站点链接]
 >
-> Whitepaper + security disclosure: [站点链接]
->
-> Seeking a lead maintainer. Protocol source transfers privately after selection. DMs open.
+> Seeking a lead maintainer. Source transfers privately. DMs open.
 
 ---
 
 ## 主帖（中文）
 
-> HEN（衡远网络）文档站已公开。
+> HEN（衡远网络）文档站已公开：为 10 年以上运行设计，无团队预留、无增发特权、创世后不留治理权限的 PoW 公链。
 >
-> 一条为 10 年以上长期运行而设计的 PoW 公链：无团队预留、无增发特权、创世后项目不留治理权限。
+> 白皮书与安全披露：[站点链接]
 >
-> 白皮书 v2.3 与安全披露：[站点链接]
-> 文档仓库：[文档仓库]
->
-> 现寻找一位主牵线人接手推进；协议源码将在确定人选后私下移交，欢迎私信。
+> 现寻找主牵线人；源码在确定人选后私下移交。欢迎私信。
 
 ---
 

@@ -13,7 +13,9 @@ Public documentation website and published documents for **HEN (Horizon Equilibr
 | Security Vulnerability Disclosure Statement (EN) | [security.html](security.html) | [.docx](downloads/HEN-Security-Vulnerability-Disclosure-EN.docx) |
 | Security Vulnerability Disclosure Statement (ZH) | — | [.docx](downloads/HEN-Security-Vulnerability-Disclosure-ZH.docx) |
 
-Live site: https://37mpnszopjre0riemd4.traesite.cn
+Live sites:
+- GitHub Pages: https://leehyunseokhen.github.io/HorizonEquilibriumNetwork/
+- Mirror: https://37mpnszopjre0riemd4.traesite.cn
 
 ## Status
 
@@ -58,9 +60,13 @@ python3 -m http.server 8000
 
 ## Protocol source
 
-The chain implementation, contracts and node software are **not** part of this repository.
-<!-- TODO: replace with the public repository URL once it exists. -->
-Protocol source: _to be announced._
+The chain implementation, contracts and node software are **not** part of this repository
+and are **not published here**. They are transferred privately to the selected lead
+maintainer after handover, as described in
+[docs/handover/LEAD-CONNECTOR-ROLE.md](docs/handover/LEAD-CONNECTOR-ROLE.md).
+
+This repository publishes the documentation and the website only. It does not claim that
+the protocol source is open source.
 
 ## Contributing
 

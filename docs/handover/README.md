@@ -4,7 +4,7 @@
 
 ## 这个包是做什么的
 
-用于在 **X 公开发布 HEN 项目并开源** 的同时，把项目交给一位「主牵线人」（Lead Connector）继续推进。本包解决三件事：
+用于在 **X 公开发布 HEN 项目文档** 的同时，把项目交给一位「主牵线人」（Lead Connector）继续推进。本包解决三件事：
 
 1. 公开发布说什么、怎么说 —— `X-ANNOUNCEMENT.md`
 2. 牵线人是什么角色、怎么选 —— `LEAD-CONNECTOR-ROLE.md`
@@ -34,7 +34,7 @@
 | `LEAD-CONNECTOR-ROLE.md` | 牵线人角色定义、权限边界、筛选标准与评估流程 |
 | `HANDOVER-CHECKLIST.md` | 代码、域名、账号、链上权限等逐项交接清单与验收标准 |
 | `X-ANNOUNCEMENT.md` | X 主帖（中/英）、Thread、置顶回复与发布前检查 |
-| `LICENSE` | MIT 许可证，随开源仓库一起发布 |
+| `LICENSE` | MIT 许可证，随公开文档仓库一起发布 |
 
 ## 建议使用顺序
 

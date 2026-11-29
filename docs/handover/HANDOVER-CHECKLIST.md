@@ -12,7 +12,7 @@
 ## 1. 代码与仓库
 
 - [ ] 仓库所有权/组织管理员已移交（或迁入中立组织）
-- [ ] 开源许可证已添加（MIT，见 `LICENSE`）
+- [ ] 文档许可证已添加（MIT，见 `LICENSE`）
 - [ ] 已清除个人密钥、`.env`、CI secrets、历史提交中的敏感信息
 - [ ] 默认分支保护、Review 规则、发布流程已设置
 - [ ] README / CONTRIBUTING / SECURITY 文档齐全

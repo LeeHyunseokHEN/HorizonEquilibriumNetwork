@@ -11,6 +11,7 @@ Public documentation website and published documents for **HEN (Horizon Equilibr
 |---|---|---|
 | Detailed Project Whitepaper v2.3 (EN) | [whitepaper.html](whitepaper.html) | [.docx](downloads/HEN-Whitepaper-v2.3-EN.docx) |
 | Security Vulnerability Disclosure Statement (EN) | [security.html](security.html) | [.docx](downloads/HEN-Security-Vulnerability-Disclosure-EN.docx) |
+| Deployment Plan v1.0 (EN · 27 pages) | [deployment.html](deployment.html) | [.pdf](downloads/HEN-Deployment-Plan-EN.pdf) |
 
 Live sites:
 - GitHub Pages: https://leehyunseokhen.github.io/HorizonEquilibriumNetwork/

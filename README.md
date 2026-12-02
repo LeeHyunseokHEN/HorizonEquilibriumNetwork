@@ -1,6 +1,6 @@
 # HEN — Horizon Equilibrium Network
 
-Public documentation website and published documents for **HEN (Horizon Equilibrium Network / 衡远网络)**, a decentralized public chain designed for long-term, rule-based operation.
+Public documentation website and published documents for **HEN (Horizon Equilibrium Network)**, a decentralized public chain designed for long-term, rule-based operation.
 
 > **Scope of this repository:** the documentation website and published documents only.
 > The protocol implementation is maintained separately — see [Protocol source](#protocol-source).
@@ -11,7 +11,6 @@ Public documentation website and published documents for **HEN (Horizon Equilibr
 |---|---|---|
 | Detailed Project Whitepaper v2.3 (EN) | [whitepaper.html](whitepaper.html) | [.docx](downloads/HEN-Whitepaper-v2.3-EN.docx) |
 | Security Vulnerability Disclosure Statement (EN) | [security.html](security.html) | [.docx](downloads/HEN-Security-Vulnerability-Disclosure-EN.docx) |
-| Security Vulnerability Disclosure Statement (ZH) | — | [.docx](downloads/HEN-Security-Vulnerability-Disclosure-ZH.docx) |
 
 Live sites:
 - GitHub Pages: https://leehyunseokhen.github.io/HorizonEquilibriumNetwork/
@@ -36,12 +35,7 @@ Live sites:
 │   ├── style.css
 │   ├── app.js
 │   └── media/media/        # Figures used by the whitepaper
-├── downloads/              # Published .docx documents
-├── docs/handover/          # Maintainer handover kit
-│   ├── README.md
-│   ├── LEAD-CONNECTOR-ROLE.md
-│   ├── HANDOVER-CHECKLIST.md
-│   └── X-ANNOUNCEMENT.md
+├── downloads/              # Published .docx documents (English only)
 ├── CONTRIBUTING.md
 ├── SECURITY.md
 ├── LICENSE
@@ -61,9 +55,8 @@ python3 -m http.server 8000
 ## Protocol source
 
 The chain implementation, contracts and node software are **not** part of this repository
-and are **not published here**. They are transferred privately to the selected lead
-maintainer after handover, as described in
-[docs/handover/LEAD-CONNECTOR-ROLE.md](docs/handover/LEAD-CONNECTOR-ROLE.md).
+and are **not published here**. They are transferred privately to a selected lead maintainer
+after a trial task and a public handover notice.
 
 This repository publishes the documentation and the website only. It does not claim that
 the protocol source is open source.
@@ -77,12 +70,6 @@ improvements are welcome.
 
 Please do **not** open public issues for unfixed vulnerabilities. See [SECURITY.md](SECURITY.md)
 and [security.html](security.html) for the private reporting channel and disclosure timeline.
-
-## Maintainer
-
-HEN is looking for a **lead maintainer / connector** — a maintainer, not an owner.
-Scope, boundaries and screening criteria are in
-[docs/handover/LEAD-CONNECTOR-ROLE.md](docs/handover/LEAD-CONNECTOR-ROLE.md).
 
 ## Licence
 

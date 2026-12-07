@@ -94,7 +94,7 @@ ordering, parameter changes and the limits of collective decision are
 treated as explicit rules rather than as continuing managerial
 discretion. The vision contains three testable commitments. First, no
 permanent operator role is assumed. Second, the path by which any state
-change can be made is public on-chain and recomputable by third parties.
+change can be made is public and independently recomputable by third parties.
 Third, parameter changes must pass through a proposal process with a
 threshold, a time limit and attributable responsibility.</p>
 <p>The boundary of this vision must also be stated. Eliminating human
@@ -274,7 +274,7 @@ claim window has a bounded minimum in the model</td>
 <td>No permanent operator role is assumed; permissions, where they
 exist, sit behind a timelock</td>
 <td>No privileged role beyond the governed timelock</td>
-<td>On-chain permission state is queryable</td>
+<td>Permission state is queryable</td>
 </tr>
 <tr class="odd">
 <td>Automation over manual intervention</td>
@@ -382,8 +382,8 @@ state root</td>
 <p>Roles form a capability gradient rather than an identity barrier. A
 user node may apply to become a verification node once it meets uptime
 and storage requirements, and a verification node may join consensus
-once it meets hashpower and stake thresholds. The upgrade itself is an
-on-chain operation that must be announced and open to challenge by other
+once it meets hashpower and stake thresholds. The upgrade itself is a
+protocol-level operation that must be announced and open to challenge by other
 nodes, preventing the emergence of an internal whitelist.</p>
 <h2 id="transaction-lifecycle">3.2 Transaction Lifecycle</h2>
 <p>A transaction passes through six observable stages from signing to
@@ -405,7 +405,7 @@ satisfying proof of work and the valid longest chain rule are accepted,
 while invalid and malicious forks are excluded. Sixth, finality
 confirmation. Once a block accumulates a confirmation depth, the
 transaction is treated as economically final; the depth required by
-bridges and exchanges is set by their own risk controls, not by the
+external integrators is set by their own risk controls, not by the
 protocol.</p>
 <p>The cost of this flow is longer confirmation time. HEN deliberately
 adds no separate fast-confirmation layer: stacking probabilistic fast
@@ -873,17 +873,17 @@ likelihood and separates mitigation from residual risk.</p>
 <td>Zero-day exploits may still cause loss</td>
 </tr>
 <tr class="even">
-<td>Economic model imbalance</td>
-<td>Poorly set release and deduction parameters</td>
-<td>Accounting drift; incentives fail</td>
-<td>Medium-high</td>
-<td>Adjustable parameters, simulation gate, annual review</td>
-<td>Simulation cannot capture real market behaviour</td>
+<td>Parameter mismatch in the model</td>
+<td>Parameter values not supported by simulation</td>
+<td>Accounting drift; the modelled state may leave its intended range</td>
+<td>Medium</td>
+<td>Adjustable parameters, simulation gate, review</td>
+<td>Open question; simulation cannot settle behaviour</td>
 </tr>
 <tr class="odd">
 <td>Governance attack</td>
 <td>Whale collusion, borrowed voting power, proposal spam</td>
-<td>Adverse proposals pass; misuse of pooled funds</td>
+<td>Adverse proposals pass; misuse of shared resources</td>
 <td>Medium</td>
 <td>Quorum, timelock, bond, snapshot voting</td>
 <td>Large holders retain outsized influence</td>
@@ -904,29 +904,14 @@ likelihood and separates mitigation from residual risk.</p>
 <td>Hashpower dispersion incentives, checkpoints, depth guidance</td>
 <td>Small-hashpower networks remain attackable over time</td>
 </tr>
-<tr class="even">
-<td>Liquidity and market</td>
-<td>Thin participation, large disposals, exchange access limits</td>
-<td>Severe price swings; wider slippage</td>
-<td>High</td>
-<td>No market commitments; disclosure only</td>
-<td>Price stability cannot be promised</td>
-</tr>
-<tr class="odd">
-<td>Regulatory reclassification</td>
-<td>A jurisdiction treats the token as a security or restricted payment
-instrument</td>
-<td>Trading restrictions, access limits, higher compliance cost</td>
-<td>Medium-high</td>
-<td>No return promise, proactive disclosure, legal review</td>
-<td>Classification rests with regulators</td>
-</tr>
+
+
 <tr class="even">
 <td>Operational continuity</td>
-<td>Participants disengage; governance stalls</td>
+<td>Sustained interest lapses; governance discussion stalls</td>
 <td>Decisions slow; work stalls</td>
 <td>Medium</td>
-<td>Permission list, incentive design, review cadence</td>
+<td>Review cadence; documented open questions</td>
 <td>Low participation reduces decision efficiency</td>
 </tr>
 </tbody>
@@ -1015,9 +1000,9 @@ than it yields</td>
 <h1 id="appendix-b-relationship-to-the-research-document">Appendix B
 Relationship to the Research Document</h1>
 <p>This paper is the mechanism-design layer: it describes how a
-hypothetical protocol could order transactions, bound parameters,
-release or bound an internal accounting unit, and how such choices could
-be verified. It does not elaborate the steady-state ledger structure, the
+hypothetical protocol could order transactions, bound parameters and
+represent the accounting unit of a hypothetical state machine — not a
+tradable asset — and how such choices could be verified. It does not elaborate the ledger structure, the
 full game-theoretic analysis of the hybrid consensus or the state-monitoring metrics
 framework. Those belong to a separate
 research document; the relationship is parallel rather than substitutive
@@ -1025,9 +1010,8 @@ research document; the relationship is parallel rather than substitutive
 their rationale and direction for improvement.</p>
 <p>When research conclusions conflict with paper parameters, the
 response is a governance proposal with simulation results rather than a
-silent edit of the text. The paper changes with version updates, while
-on-chain parameters change only through governance; where the two
-diverge, on-chain state prevails.</p>
+silent edit of the text. The paper changes with version updates, and parameter questions remain
+open for further research.</p>
 <h1 id="appendix-c-version-history">Appendix C Version History</h1>
 <p>Table C.1 Version history</p>
 <div class="table-wrap"><table class="doc-table">
@@ -1058,12 +1042,7 @@ model, scenario projections, contract architecture and permission
 matrix, parameter-control boundaries, risk matrix and compliance
 notes</td>
 </tr>
-<tr class="odd">
-<td>v2.1</td>
-<td>2026-11-29</td>
-<td>Clarified the hypothetical genesis delivery sequence and added
-disclosure commitments for addresses and large transfers</td>
-</tr>
+
 <tr class="even">
 <td>v2.2</td>
 <td>2026-11-29</td>

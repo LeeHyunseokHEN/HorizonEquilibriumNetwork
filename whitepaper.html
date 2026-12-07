@@ -51,7 +51,7 @@
 <a class="toc-l2" href="#governance-parameters">4.2 Governance Parameters</a>
 <a class="toc-l2" href="#proposal-lifecycle">4.3 Proposal Lifecycle</a>
 <a class="toc-l2" href="#governance-attack-surface">4.4 Governance Attack Surface</a>
-<a class="toc-l1" href="#zero-knowledge-proof-phased-roadmap">5 Zero-Knowledge Proof: Open Questions</a>
+<a class="toc-l1" href="#zero-knowledge-proof-open-questions">5 Zero-Knowledge Proof: Open Questions</a>
 <a class="toc-l1" href="#core-smart-contract-architecture">6 Core Smart Contract Architecture</a>
 <a class="toc-l2" href="#contract-inventory">6.1 Contract Inventory</a>
 <a class="toc-l2" href="#governance-and-timelock">6.2 Governance and Timelock</a>
@@ -89,20 +89,20 @@
 <h1 id="project-vision-and-positioning">1 Project Vision and
 Positioning</h1>
 <h2 id="vision">1.1 Vision</h2>
-<p>HEN aims to build a public chain in which rules matter more than
-operations: value transfer, incentive distribution and governance
-decisions are driven as far as possible by code execution and community
-consensus rather than by a team making continuous judgement calls. The
-vision contains three testable commitments. First, after genesis the
-project holds no governance privilege. Second, the path by which any state change can be made is public on-chain and recomputable by third parties. Third, parameter changes must pass through a proposal process
-with a threshold, a time limit and attributable responsibility.</p>
+<p>HEN is a design exercise in rule-driven governance. Transaction
+ordering, parameter changes and the limits of collective decision are
+treated as explicit rules rather than as continuing managerial
+discretion. The vision contains three testable commitments. First, no
+permanent operator role is assumed. Second, the path by which any state
+change can be made is public on-chain and recomputable by third parties.
+Third, parameter changes must pass through a proposal process with a
+threshold, a time limit and attributable responsibility.</p>
 <p>The boundary of this vision must also be stated. Eliminating human
-judgement entirely is not feasible today: contract migration, bridge
-parameters and emergency handling in extreme situations still require
-some form of collective decision. HEN does not pretend these judgements
-disappear; it places them all inside a public governance process and
-lengthens the visibility period of decisions so that participants have
-time to react before an outcome takes effect.</p>
+judgement entirely is not feasible: contract migration, bridge parameters
+and emergency handling in extreme situations still require some form of
+collective decision. HEN does not pretend these judgements disappear; it
+places them inside a public governance process with longer decision
+visibility.</p>
 <h2 id="positioning">1.2 Positioning</h2>
 <p>Functionally, HEN is a design for a hypothetical transaction-ordering
 protocol. Institutionally, it is a rule system for long-horizon accounting
@@ -132,13 +132,13 @@ multi-signal difficulty adjustment</td>
 </tr>
 <tr class="even">
 <td>Economic</td>
-<td>Verifiable steady-state economy (modelled)</td>
-<td>Release-curve and parameter modelling, governance ceilings; no
-fixed figures asserted</td>
+<td>Parameter and incentive modelling</td>
+<td>Incentive and parameter modelling, governance ceilings; no fixed
+figures asserted</td>
 </tr>
 <tr class="odd">
 <td>Governance</td>
-<td>Community-led protocol after genesis</td>
+<td>Hypothetical governance rules</td>
 <td>Governor + Timelock; no privileged operator</td>
 </tr>
 <tr class="even">
@@ -313,8 +313,7 @@ rule rigidly into contracts means later privacy and scaling modules
 require a hard fork, while keeping many upgrade hooks returns to the old
 problem of centralized control. HEN limits the upgradeable surface: only
 an explicitly enumerated module registry and parameter table may be
-modified by governance, while core accounting constants and the shape
-of the release curve are written into immutable code that no
+modified by governance, while core accounting constants are written into immutable code that no
 proposal can alter.</p>
 <p>Principal-first and sybil resistance also conflict: overly strict
 identity and behaviour checks raise the participation barrier and weaken
@@ -726,7 +725,7 @@ ineffective</td>
 </tr>
 </tbody>
 </table></div>
-<h1 id="zero-knowledge-proof-phased-roadmap">5 Zero-Knowledge Proof:
+<h1 id="zero-knowledge-proof-open-questions">5 Zero-Knowledge Proof:
 Open Questions</h1>
 <p>Whether zero-knowledge proofs belong in the design at all remains an
 open question. This section records the question rather than a delivery
@@ -884,7 +883,7 @@ likelihood and separates mitigation from residual risk.</p>
 <tr class="odd">
 <td>Governance attack</td>
 <td>Whale collusion, borrowed voting power, proposal spam</td>
-<td>Adverse proposals pass; common-pool misuse</td>
+<td>Adverse proposals pass; misuse of pooled funds</td>
 <td>Medium</td>
 <td>Quorum, timelock, bond, snapshot voting</td>
 <td>Large holders retain outsized influence</td>
@@ -1005,10 +1004,6 @@ executes</td>
 <td>Quorum</td>
 <td>Minimum participating voting weight required for a proposal to be
 valid</td>
-</tr>
-<tr class="odd">
-<td>Optional shielded transfer</td>
-<td>A user-activated privacy transfer feature, off by default</td>
 </tr>
 <tr class="even">
 <td>Economic finality</td>

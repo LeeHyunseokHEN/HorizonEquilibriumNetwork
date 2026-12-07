@@ -33,54 +33,36 @@
       <span class="toc-badge">draft</span>
     </div>
     <nav class="toc" aria-label="Table of contents">
-      <a class="toc-l1" href="#abstract">Abstract</a>
-<a class="toc-l1" href="#project-vision-and-positioning">1 Project Vision and
-Positioning</a>
+<a class="toc-l1" href="#abstract">Abstract</a>
+<a class="toc-l1" href="#project-vision-and-positioning">1 Project Vision and Positioning</a>
 <a class="toc-l2" href="#vision">1.1 Vision</a>
 <a class="toc-l2" href="#positioning">1.2 Positioning</a>
 <a class="toc-l2" href="#problems-addressed">1.3 Problems Addressed</a>
 <a class="toc-l2" href="#scope-of-this-paper">1.4 Scope of This Paper</a>
 <a class="toc-l1" href="#design-principles">2 Design Principles</a>
-<a class="toc-l1" href="#network-architecture-and-consensus-mechanism">3 Network
-Architecture and Consensus Mechanism</a>
+<a class="toc-l1" href="#network-architecture-and-consensus-mechanism">3 Network Architecture and Consensus Mechanism</a>
 <a class="toc-l2" href="#layered-model">3.1 Layered Model</a>
 <a class="toc-l2" href="#transaction-lifecycle">3.2 Transaction Lifecycle</a>
 <a class="toc-l2" href="#consensus-mechanism">3.3 Consensus Mechanism</a>
 <a class="toc-l2" href="#difficulty-adjustment">3.4 Difficulty Adjustment</a>
-<a class="toc-l2" href="#known-limitations-and-open-questions">3.5 Known Limitations and
-Open Questions</a>
-<a class="toc-l1" href="#token-utility">4 Token Utility</a>
-<a class="toc-l1" href="#developer-incentives">5 Developer Incentives</a>
-<a class="toc-l1" href="#protocol-treasury-and-continuous-deflation">6 Protocol Treasury
-and Deflation Limits</a>
-<a class="toc-l2" href="#treasury-governance-and-spending">6.1 Treasury Governance and
-Spending</a>
-<a class="toc-l2" href="#limits-of-deflation">6.2 Limits of Deflation</a>
-<a class="toc-l1" href="#governance-framework">7 Governance Framework</a>
-<a class="toc-l2" href="#architecture">7.1 Architecture</a>
-<a class="toc-l2" href="#governance-parameters">7.2 Governance Parameters</a>
-<a class="toc-l2" href="#proposal-lifecycle">7.3 Proposal Lifecycle</a>
-<a class="toc-l2" href="#governance-attack-surface">7.4 Governance Attack Surface</a>
-<a class="toc-l1" href="#zero-knowledge-proof-phased-roadmap">8 Zero-Knowledge Proof
-Phased Roadmap</a>
-<a class="toc-l1" href="#core-smart-contract-architecture">9 Core Smart Contract
-Architecture</a>
-<a class="toc-l2" href="#contract-inventory">9.1 Contract Inventory</a>
-<a class="toc-l2" href="#token-contract">9.2 Unit-of-Account Contract</a>
-<a class="toc-l2" href="#governance-and-timelock">9.3 Governance and Timelock</a>
-<a class="toc-l2" href="#pre-launch-checklist">9.4 Pre-Launch Checklist</a>
-<a class="toc-l1" href="#parameter-master-table-and-adjustable-boundaries">10 Parameter
-Control and Adjustable Boundaries</a>
-<a class="toc-l1" href="#development-roadmap">11 Development Roadmap</a>
-<a class="toc-l1" href="#security-risks-and-compliance">12 Security, Risks and
-Compliance</a>
-<a class="toc-l2" href="#risk-matrix">12.1 Risk Matrix</a>
-<a class="toc-l2" href="#security-measures">12.2 Security Measures</a>
-<a class="toc-l2" href="#compliance">12.3 Compliance</a>
-<a class="toc-l1" href="#disclaimer">13 Disclaimer</a>
+<a class="toc-l2" href="#known-limitations-and-open-questions">3.5 Known Limitations and Open Questions</a>
+<a class="toc-l1" href="#governance-framework">4 Governance Framework</a>
+<a class="toc-l2" href="#architecture">4.1 Architecture</a>
+<a class="toc-l2" href="#governance-parameters">4.2 Governance Parameters</a>
+<a class="toc-l2" href="#proposal-lifecycle">4.3 Proposal Lifecycle</a>
+<a class="toc-l2" href="#governance-attack-surface">4.4 Governance Attack Surface</a>
+<a class="toc-l1" href="#zero-knowledge-proof-phased-roadmap">5 Zero-Knowledge Proof Phased Roadmap</a>
+<a class="toc-l1" href="#core-smart-contract-architecture">6 Core Smart Contract Architecture</a>
+<a class="toc-l2" href="#contract-inventory">6.1 Contract Inventory</a>
+<a class="toc-l2" href="#governance-and-timelock">6.2 Governance and Timelock</a>
+<a class="toc-l1" href="#parameter-master-table-and-adjustable-boundaries">7 Parameter Control and Adjustable Boundaries</a>
+<a class="toc-l1" href="#security-risks-and-compliance">8 Security, Risks and Compliance</a>
+<a class="toc-l2" href="#risk-matrix">8.1 Risk Matrix</a>
+<a class="toc-l2" href="#security-measures">8.2 Security Measures</a>
+<a class="toc-l2" href="#compliance">8.3 Compliance</a>
+<a class="toc-l1" href="#disclaimer">9 Disclaimer</a>
 <a class="toc-l1" href="#appendix-a-glossary">Appendix A Glossary</a>
-<a class="toc-l1" href="#appendix-b-relationship-to-the-research-document">Appendix B
-Relationship to the Research Document</a>
+<a class="toc-l1" href="#appendix-b-relationship-to-the-research-document">Appendix B Relationship to the Research Document</a>
 <a class="toc-l1" href="#appendix-c-version-history">Appendix C Version History</a>
     </nav>
     <div class="toc-download">
@@ -100,7 +82,7 @@ Relationship to the Research Document</a>
     <div class="doc-body">
       <div class="notice"><strong>Research design document.</strong> No implementation, no running network, no testnet, no audit and no launch commitment. No token, allocation, airdrop, whitelist or role is offered. Amounts and supply are internal accounting notation only.</div>
 <h1 id="abstract">Abstract</h1>
-<p>Horizon Equilibrium Network (HEN) is a research design document for a hypothetical proof-of-work protocol, studied over a horizon of more than ten years. Its starting point is a question rather than a product: can a public chain keep its security budget, circulating supply and governance legitimacy in balance over a long horizon, without a permanent centralised operating team, without issuance privileges and without concealed control?</p>
+<p>Horizon Equilibrium Network (HEN) is a research design document for a hypothetical proof-of-work protocol, studied over a horizon of more than ten years. Its starting point is a question rather than a product: can a public chain keep its security budget, its unit of account and governance legitimacy in balance over a long horizon, without a permanent centralised operating team and without privileged control?</p>
 <p>This document is a mechanism-design exercise. It specifies consensus, transaction lifecycle, conditional transactions, ordering, parameter control and governance as research proposals, and it records open questions rather than claiming a deployed system. No implementation is published, no network is running, and no token, allocation, airdrop, whitelist or role is offered.</p>
 <p>Any reference to an amount, unit or supply in this document is internal accounting notation used to describe a hypothetical state machine. It does not correspond to a tradable asset and confers no right on any person.</p>
 <p>All figures and parameters discussed are design hypotheses or scenario assumptions for further simulation, not forecasts or commitments.</p>
@@ -112,9 +94,7 @@ operations: value transfer, incentive distribution and governance
 decisions are driven as far as possible by code execution and community
 consensus rather than by a team making continuous judgement calls. The
 vision contains three testable commitments. First, after genesis the
-project holds no governance privilege. Second, the path by which any
-allocation can be moved is public on-chain and recomputable by third
-parties. Third, parameter changes must pass through a proposal process
+project holds no governance privilege. Second, the path by which any state change can be made is public on-chain and recomputable by third parties. Third, parameter changes must pass through a proposal process
 with a threshold, a time limit and attributable responsibility.</p>
 <p>The boundary of this vision must also be stated. Eliminating human
 judgement entirely is not feasible today: contract migration, bridge
@@ -124,9 +104,9 @@ disappear; it places them all inside a public governance process and
 lengthens the visibility period of decisions so that participants have
 time to react before an outcome takes effect.</p>
 <h2 id="positioning">1.2 Positioning</h2>
-<p>Functionally, HEN is a general-purpose value settlement network with
-a native token. Institutionally, it is a rule system targeting
-circulating-supply stability and incentive sustainability. In terms of
+<p>Functionally, HEN is a general-purpose value settlement design.
+Institutionally, it is a rule system for long-horizon accounting and
+incentive balance. In terms of
 power structure, it is a protocol layer that transfers control to the
 community soon after genesis. These three statements translate into the
 four positioning dimensions below.</p>
@@ -154,18 +134,18 @@ multi-signal difficulty adjustment</td>
 <tr class="even">
 <td>Economic</td>
 <td>Verifiable steady-state economy (modelled)</td>
-<td>Release-curve and burn-stream modelling, governance ceilings; no
+<td>Release-curve and parameter modelling, governance ceilings; no
 fixed figures asserted</td>
 </tr>
 <tr class="odd">
 <td>Governance</td>
 <td>Community-led protocol after genesis</td>
-<td>Governor + Timelock; no reserved project privileges</td>
+<td>Governor + Timelock; no privileged operator</td>
 </tr>
 <tr class="even">
 <td>Compliance</td>
 <td>Open protocol with proactive disclosure</td>
-<td>No yield promise, no buyback, public risk disclosure</td>
+<td>No return promise, no buyback, public risk disclosure</td>
 </tr>
 </tbody>
 </table></div>
@@ -199,26 +179,24 @@ incremental patches.</p>
 </thead>
 <tbody>
 <tr class="odd">
-<td>Shrinking circulating supply</td>
-<td>Fixed supply with one-way accumulating burns; usable float becomes
+<td>Accounting-unit pressure</td>
+<td>A fixed accounting unit with one-way accumulating deductions; usable float becomes
 insufficient and fee markets lose elasticity</td>
-<td>A fixed internal accounting unit with a modelled burn-and-release
-schedule over a long horizon</td>
+<td>A fixed internal accounting unit with a modelled release schedule over a long horizon</td>
 <td>Long-term security budget still depends on the fee market</td>
 </tr>
 <tr class="even">
 <td>Reward curve decaying too fast</td>
-<td>Halving schedules push block rewards towards zero, causing a
+<td>Step-down schedules push block rewards towards zero, causing a
 cliff-edge drop in security budget</td>
-<td>Gradual modelled release instead of stepped halving; burn rate
-treated as a bounded design variable</td>
-<td>Early release is comparatively high and must be offset by burns</td>
+<td>Gradual modelled release instead of step-down schedules; deduction rate treated as a bounded design variable</td>
+<td>Early release is comparatively high and must be offset by deductions</td>
 </tr>
 <tr class="odd">
 <td>Long-term project control</td>
-<td>Team reserves, advisor allocations, upgradeable proxies and multisig
+<td>Team holdings, advisor stakes, upgradeable proxies and multisig
 backdoors amount to de facto control</td>
-<td>No team or advisor allocation; control assumed to be renounced after
+<td>No team or advisor stake; control assumed to be renounced after
 genesis</td>
 <td>Early ecosystem momentum is weaker and depends on community
 self-organization</td>
@@ -234,7 +212,7 @@ responsiveness</td>
 </tr>
 <tr class="odd">
 <td>Privacy and scaling shipped at once</td>
-<td>Mainnet is a complex system with a large attack surface, high audit
+<td>A production network is a complex system with a large attack surface, high audit
 cost and difficult fault isolation</td>
 <td>Three phases: stabilize the base layer, then optional shielded
 transfers, then ZK-Rollup</td>
@@ -253,19 +231,18 @@ cost-free design.</p>
 framework, contract architecture, parameter control and risk
 disclosure. Deeper research topics — steady-state
 ledger structure, complete game-theoretic analysis of the hybrid
-consensus, and circulating-state monitoring metrics — are carried by a
+consensus, and state-monitoring metrics — are carried by a
 separate research document. The two evolve in parallel and do not
 replace each other.</p>
-<p>Suggested reading paths: readers focused on the economic model may go
-directly to Sections 4, 5 and 6; readers focused on implementation to Sections
-3, 8 and 9; readers focused on governance and risk to Sections 7 and
-12; readers who need to verify specific numbers should use the parameter
-master table in Section 10 and the tables in each section.</p>
+<p>Suggested reading paths: readers focused on governance may go
+directly to Sections 4 and 7; readers focused on implementation to
+Sections 3 and 6; readers focused on risk to Section 8; readers who need
+to check specific values should use the parameter table in Section 7.</p>
 <h1 id="design-principles">2 Design Principles</h1>
 <p>Six principles provide the criteria against which every mechanism in
 this paper is judged. When mechanisms conflict, the following precedence
 applies: principal and rules first &gt; minimized governance privilege
-&gt; automation over manual intervention &gt; verifiable deflation &gt;
+&gt; automation over manual intervention &gt; verifiable accounting &gt;
 phased delivery &gt; public auditability. This precedence itself must
 remain stable under governance, otherwise the principles lose their
 binding force.</p>
@@ -296,8 +273,7 @@ claim window has a bounded minimum in the model</td>
 </tr>
 <tr class="even">
 <td>Minimized governance privilege</td>
-<td>After genesis the project retains no long-term privilege; the
-treasury is controlled only by the timelock</td>
+<td>After genesis the project retains no long-term privilege; the common pool is controlled only by the timelock</td>
 <td>Ownership renounced or transferred to the timelock; genesis multisig
 used only as transition</td>
 <td>On-chain permission query plus transfer script records</td>
@@ -312,10 +288,10 @@ claims</td>
 computable</td>
 </tr>
 <tr class="even">
-<td>Verifiable deflation</td>
-<td>All burns go to a public burn address and events can be
-independently checked</td>
-<td>Burn address constant is public; every burn emits an event log</td>
+<td>Verifiable accounting</td>
+<td>All deductions go to a public, keyless address and can be independently checked</td>
+<td>The destination constant is public; every deduction emits an
+event log</td>
 <td>Aggregate event logs and reconcile against balances</td>
 </tr>
 <tr class="odd">
@@ -327,8 +303,7 @@ proposal</td>
 </tr>
 <tr class="even">
 <td>Public auditability</td>
-<td>Parameters, code and burn records are open to third-party
-verification</td>
+<td>Parameters, code and accounting records are open to third-party verification</td>
 <td>Parameter tables, contract sources, deployment scripts and audit
 reports published</td>
 <td>Third-party recomputation against audit reports</td>
@@ -341,16 +316,17 @@ rule rigidly into contracts means later privacy and scaling modules
 require a hard fork, while keeping many upgrade hooks returns to the old
 problem of centralized control. HEN limits the upgradeable surface: only
 an explicitly enumerated module registry and parameter table may be
-modified by governance, while total supply, the burn address and the
-shape of the release curve are written into immutable code that no
+modified by governance, while core accounting constants and the shape
+of the release curve are written into immutable code that no
 proposal can alter.</p>
 <p>Principal-first and sybil resistance also conflict: overly strict
 identity and behaviour checks raise the participation barrier and weaken
 the predictability that rules-first implies. HEN confines sybil defence
 to the incentive distribution step (incentive scoring) and introduces no
-global identity system, accepting that some allocation may reach sybil
+global identity system, accepting that some incentive may reach sybil
 addresses and offsetting that loss through window recycling and
-subsequent governance burns.</p>
+subsequent governance deductions.</p>
+<p><strong>Open question.</strong> Security budget and incentive balance are treated as open design questions; no treasury, burn schedule or release schedule is specified.</p>
 <h1 id="network-architecture-and-consensus-mechanism">3 Network
 Architecture and Consensus Mechanism</h1>
 <h2 id="layered-model">3.1 Layered Model</h2>
@@ -444,8 +420,7 @@ layer and bear the risk themselves.</p>
 <h2 id="consensus-mechanism">3.3 Consensus Mechanism</h2>
 <p>HEN uses a lightweight hybrid consensus: proof of work provides the
 cost anchor for sybil and tamper resistance, while a weight derived from
-time and verifiable behaviour determines block reward allocation and
-block production priority. The purpose is to preserve the security
+time and verifiable behaviour determines block reward composition and block production priority. The purpose is to preserve the security
 properties of PoW while reducing the intensity of a pure hashpower arms
 race and providing a smoother incentive base for long-term
 operation.</p>
@@ -575,196 +550,17 @@ still in design without a final specification.</p>
 </li>
 </ul>
 <p>These issues will be iterated in technical specification documents
-and simulations. The position of this paper is that explicitly listing
-uncertainty is more responsible than claiming resolution through an
+and simulations. The position of this paper is that explicitly naming uncertainty is more responsible than claiming resolution through an
 unvalidated formula.</p>
-<h1 id="token-utility">4 Token Utility</h1>
-<p>HEN utility follows three lines: using the network requires spending,
-maintaining the network earns, and governing the network carries weight.
-The token carries no fixed yield, buyback or price support commitment;
-its value is determined entirely by market supply and demand.</p>
-<p>Table 6 Token utility</p>
-<div class="table-wrap"><table class="doc-table">
-<colgroup>
-<col style="width: 25%"/>
-<col style="width: 25%"/>
-<col style="width: 25%"/>
-<col style="width: 25%"/>
-</colgroup>
-<thead>
-<tr class="header">
-<th><strong>Utility</strong></th>
-<th><strong>User</strong></th>
-<th><strong>Measurement and constraint</strong></th>
-<th><strong>Governance-adjustable</strong></th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Transaction fees (gas)</td>
-<td>All transaction senders</td>
-<td>Charged by computational complexity and storage use; base fee floats
-with congestion</td>
-<td>Base fee and burn rate adjustable</td>
-</tr>
-<tr class="even">
-<td>Validator incentives</td>
-<td>Consensus and verification nodes</td>
-<td>Distributed by block reward weight, covering block and validation
-rewards</td>
-<td>Distribution split adjustable</td>
-</tr>
-<tr class="odd">
-<td>Delegation and staking</td>
-<td>Token holders</td>
-<td>Delegate to validators and share rewards pro rata; undelegation has
-a queuing period</td>
-<td>Queuing period and minimum stake adjustable</td>
-</tr>
-<tr class="even">
-<td>Governance voting</td>
-<td>Holders and delegators</td>
-<td>Proposals require a threshold; votes weighted by delegation;
-abstention allowed</td>
-<td>Threshold, duration and quorum adjustable</td>
-</tr>
-<tr class="odd">
-<td>Ecosystem contribution rewards</td>
-<td>Developers, auditors, researchers</td>
-<td>Booked against contribution credits; on-chain verifiable
-contributions credited automatically</td>
-<td>Category weights adjustable</td>
-</tr>
-<tr class="even">
-<td>Treasury spending unit</td>
-<td>Grant recipients</td>
-<td>Approved by governance proposal and executed by timelock</td>
-<td>Per-proposal and annual caps adjustable</td>
-</tr>
-</tbody>
-</table></div>
-<p>Two designs are easily misunderstood. First, the token is not an
-admission bond. HEN does not use proof-of-stake style stake-based
-admission; validation eligibility derives from hashpower and behavioural
-records, and holdings confer no block rights, a constraint written into
-the consensus layer. Second, delegation is not a yield promise.
-Delegation returns would vary with the unissued quota and total
-delegated amount — higher early, lower later — and the protocol commits
-to no fixed figure.</p>
-<h1 id="developer-incentives">5 Developer Incentives</h1>
-<p>The developer pool is a notional quota in the model rather than an
-issued balance. Its recipients are identifiable contributors, so it uses
-contribution credits plus user-initiated claims rather than a
-one-off snapshot. On-chain verifiable contributions (merged code,
-audited fixes, node uptime) may be credited automatically by contract;
-contributions requiring judgement (research, documentation, education)
-are credited after governance or technical committee review.</p>
-<p>Table 7 Developer incentive categories and assessment</p>
-<div class="table-wrap"><table class="doc-table">
-<colgroup>
-<col style="width: 25%"/>
-<col style="width: 25%"/>
-<col style="width: 25%"/>
-<col style="width: 25%"/>
-</colgroup>
-<thead>
-<tr class="header">
-<th><strong>Category</strong></th>
-<th><strong>Typical content</strong></th>
-<th><strong>Assessment method</strong></th>
-<th><strong>Credit basis</strong></th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Core code</td>
-<td>Protocol implementation, clients, consensus modules</td>
-<td>Merge records plus maintainer review</td>
-<td>By merged volume and complexity</td>
-</tr>
-<tr class="even">
-<td>Security and audit</td>
-<td>Vulnerability reports, audits, formal verification</td>
-<td>Severity grading plus fix confirmation</td>
-<td>One-off by severity level</td>
-</tr>
-<tr class="odd">
-<td>Governance and proposals</td>
-<td>Parameter proposals, simulation reports, economic analysis</td>
-<td>Proposal adopted with observable effect</td>
-<td>By impact</td>
-</tr>
-<tr class="even">
-<td>Nodes and infrastructure</td>
-<td>Validation nodes, RPC, explorers, monitoring</td>
-<td>Continuous uptime and availability metrics</td>
-<td>Metered monthly</td>
-</tr>
-<tr class="odd">
-<td>Tools and documentation</td>
-<td>SDKs, tutorials, multilingual documentation</td>
-<td>Usage and citation</td>
-<td>By adoption</td>
-</tr>
-<tr class="even">
-<td>Education and community</td>
-<td>Courses, support, localisation</td>
-<td>Governance review plus community feedback</td>
-<td>Reviewed quarterly</td>
-</tr>
-</tbody>
-</table></div>
-<p>Developer incentives are structured as credits plus claims rather
-than foundation disbursement in order to avoid concentrating review
-power. A single reviewer can only influence a category recommendation;
-final crediting requires two kinds of confirmation — technical
-maintainers confirm the facts, governance confirms the amount. A
-contributor who disputes an assessment may file a governance appeal
-within the same period as a proposal.</p>
-<h1 id="protocol-treasury-and-continuous-deflation">6 Protocol Treasury
-and Deflation Limits</h1>
-<h2 id="treasury-governance-and-spending">6.1 Treasury Governance and
-Spending</h2>
-<p>The protocol treasury is a modelled pool intended to sustain
-public-good spending. Its control passes entirely to the
-timelock contract after the genesis transition; every expenditure must
-pass through proposal, vote, timelock expiry and execution, and no
-administrative transfer path exists.</p>
-<p>Two proportional constraints apply: a single proposal may not exceed
-a small fraction of the current treasury balance, and cumulative
-spending in a calendar year may not exceed a larger fraction. These
-prevent one-off depletion while retaining flexibility. The constraints are themselves governance-adjustable, but proposals to
-change them require a higher threshold and a longer lock.</p>
-<figure><img alt="Figure 1" class="doc-figure" loading="lazy" src="assets/media/media/image3.png" style="width:5.74803in;height:1.91601in"/><figcaption>Figure 1 Governance proposal flow</figcaption></figure>
-
-<h2 id="limits-of-deflation">6.2 Limits of Deflation</h2>
-<p>Multiple burn streams are easily misread as “the more burning the
-better”. In fact burning has a clear ceiling logic because it also
-reduces the source of the security budget. Raising the fee burn materially
-would sharply cut validator revenue and leave long-term security
-underfunded; raising the claim burn further would materially reduce
-participation and suppress network effects. Each rate therefore has a
-governance ceiling, and changing a ceiling itself requires a
-higher-threshold proposal.</p>
-<p>A second boundary is the absence of a hard supply floor. Some
-projects commit to stop burning at a certain supply; HEN does not,
-because a hard floor creates strong anticipatory gaming near the
-threshold and removes governance flexibility. The substitute is
-parameter ceilings: as long as each burn rate stays within its ceiling,
-the pace of supply reduction remains controllable.</p>
-<p>One common misconception should be clarified: burning is not
-equivalent to price appreciation. Burning reduces supply; price still
-depends on demand, liquidity and macro conditions. Disclosing burn
-mechanisms is meant to show that supply structure is predictable, not to
-imply a price trajectory.</p>
-<h1 id="governance-framework">7 Governance Framework</h1>
-<h2 id="architecture">7.1 Architecture</h2>
+<p><em>Remaining work is listed under open questions; no schedule, phases or delivery milestones are stated.</em></p>
+<h1 id="governance-framework">4 Governance Framework</h1>
+<h2 id="architecture">4.1 Architecture</h2>
 <p>HEN uses a two-level Governor plus Timelock structure. The Governor
 handles proposals, voting and tallying; the Timelock delays execution
 and holds actual permissions. Separation matters because even a
 temporarily compromised Governor forces an attacker to wait out the
 timelock, giving holders a window to respond.</p>
-<p>Table 8 Governance permission matrix</p>
+<p>Table 6 Governance permission matrix</p>
 <div class="table-wrap"><table class="doc-table">
 <colgroup>
 <col style="width: 25%"/>
@@ -782,36 +578,30 @@ timelock, giving holders a window to respond.</p>
 </thead>
 <tbody>
 <tr class="odd">
-<td>Token contract</td>
-<td>None (core accounting constants immutable)</td>
+<td>Accounting constants</td>
+<td>None (immutable)</td>
 <td>None</td>
-<td>Key constants in immutable code</td>
+<td>Written into immutable code</td>
 </tr>
 <tr class="even">
-<td>Mining distributor</td>
-<td>Release period, distribution split, burn rate</td>
+<td>Release schedule</td>
+<td>Release period, split, deduction rate</td>
 <td>Timelock</td>
 <td>Parameter ceilings; changes effective after 7 days</td>
 </tr>
 <tr class="odd">
-<td>Airdrop contract</td>
-<td>Merkle root update, window, scoring configuration</td>
-<td>Timelock</td>
-<td>Root updates announced 72 hours in advance</td>
-</tr>
-<tr class="even">
-<td>Developer incentive contract</td>
+<td>Incentive ledger</td>
 <td>Category weights, crediting of review results</td>
 <td>Timelock</td>
 <td>Single credit ≤2% of pool balance</td>
 </tr>
-<tr class="odd">
-<td>Protocol treasury</td>
-<td>Spending, burns</td>
+<tr class="even">
+<td>Common pool</td>
+<td>Spending, deductions</td>
 <td>Timelock</td>
 <td>5% per proposal, 20% per year</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Module registry</td>
 <td>Activation of privacy and scaling modules</td>
 <td>Timelock</td>
@@ -819,8 +609,8 @@ timelock, giving holders a window to respond.</p>
 </tr>
 </tbody>
 </table></div>
-<h2 id="governance-parameters">7.2 Governance Parameters</h2>
-<p>Table 9 Recommended governance parameters</p>
+<h2 id="governance-parameters">4.2 Governance Parameters</h2>
+<p>Table 7 Recommended governance parameters</p>
 <div class="table-wrap"><table class="doc-table">
 <colgroup>
 <col style="width: 25%"/>
@@ -859,13 +649,13 @@ timelock, giving holders a window to respond.</p>
 <td>Timelock</td>
 <td>48–72 hours</td>
 <td>24–168 hours</td>
-<td>14 days for module activation and burn proposals</td>
+<td>14 days for module activation and deduction proposals</td>
 </tr>
 <tr class="odd">
 <td>Proposal bond</td>
-<td>Fixed amount (≈10,000 token value)</td>
+<td>Fixed amount (≈10,000 accounting units)</td>
 <td>Adjustable</td>
-<td>Anti-spam; refunded or burned on defeat per rules</td>
+<td>Anti-spam; refunded or deducted on defeat per rules</td>
 </tr>
 <tr class="even">
 <td>Execution grace period</td>
@@ -881,7 +671,7 @@ paralysis; a longer voting period aids deliberation but slows response
 to market change. The recommendation is looser parameters for the first
 two years after genesis (0.5% threshold, 2% quorum), tightened gradually
 once a delegation ecosystem forms.</p>
-<h2 id="proposal-lifecycle">7.3 Proposal Lifecycle</h2>
+<h2 id="proposal-lifecycle">4.3 Proposal Lifecycle</h2>
 <p>A proposal passes through submission, announcement, voting, locking
 and execution, each with explicit time limits and observable states.
 Submission locks a bond and requires a matching rationale on the
@@ -890,13 +680,13 @@ objections; votes are weighted by delegation, with abstentions counting
 toward quorum but not toward approval; once passed, the proposal enters
 the timelock and may be executed by any address afterwards — execution
 confers no privilege.</p>
-<p>For defeated proposals the bond is refunded or partially burned
+<p>For defeated proposals the bond is refunded or partially deducted
 according to rules, distinguishing malicious spam from ordinary failure.
 Discussion records of defeated proposals are retained in the off-chain
 archive so that similar proposals do not recur without accumulating
 context.</p>
-<h2 id="governance-attack-surface">7.4 Governance Attack Surface</h2>
-<p>Table 10 Governance attack surface and mitigations</p>
+<h2 id="governance-attack-surface">4.4 Governance Attack Surface</h2>
+<p>Table 8 Governance attack surface and mitigations</p>
 <div class="table-wrap"><table class="doc-table">
 <colgroup>
 <col style="width: 25%"/>
@@ -946,13 +736,12 @@ ineffective</td>
 </tr>
 </tbody>
 </table></div>
-<h1 id="zero-knowledge-proof-phased-roadmap">8 Zero-Knowledge Proof
+<h1 id="zero-knowledge-proof-phased-roadmap">5 Zero-Knowledge Proof
 Phased Roadmap</h1>
 <p>Zero-knowledge capability follows a stabilize-then-enhance order.
-Mainnet launch depends on no ZK module; privacy and scaling are upgrade
-options that governance may activate later, and activation does not
-alter issuance or allocation rules.</p>
-<p>Table 11 Three-phase zero-knowledge roadmap</p>
+A production launch depends on no ZK module; privacy and scaling are upgrade
+options that governance may activate later, and activation does not alter accounting rules.</p>
+<p>Table 9 Three-phase zero-knowledge roadmap</p>
 <div class="table-wrap"><table class="doc-table">
 <colgroup>
 <col style="width: 20%"/>
@@ -1005,15 +794,15 @@ assessed in parallel — their advantage is no trusted setup, at the cost
 of larger proofs and higher verification cost. Final selection follows
 measured data; this paper presumes no conclusion.</p>
 <p>Phase 2 requires an explicit compliance boundary. Shielded transfers
-are treated as high-risk in many jurisdictions and may trigger exchange
-delisting, AML review or outright restriction. The feature is therefore
+are treated as high-risk in many jurisdictions and may trigger market-access
+restrictions, AML review or outright restriction. The feature is therefore
 optional: off by default and user-activated; the protocol provides a
 compliance disclosure interface so that custodial services can declare
 non-support; a legal assessment must precede activation and its
 conclusions published in the activation proposal. This arrangement
 lowers overall compliance risk at the cost of limited privacy
 coverage.</p>
-<h1 id="core-smart-contract-architecture">9 Core Smart Contract
+<h1 id="core-smart-contract-architecture">6 Core Smart Contract
 Architecture</h1>
 <p>The code below illustrates logic and implementation paths rather than
 deployable product code. A real implementation would require multiple
@@ -1027,149 +816,33 @@ simulation and review before any use.</p><div class="audit-callout">
 </div>
 <p>The contract snippets in this section are <strong>illustrative, simplified and non-deployable</strong>. They omit production safeguards and must not be deployed as-is. Any real deployment requires multiple independent audits, formal verification of key invariants, and extended simulation and review.</p>
 </div>
-<h2 id="contract-inventory">9.1 Contract Inventory</h2>
-<p>Table 12 Research artifacts and responsibilities</p>
+<h2 id="contract-inventory">6.1 Contract Inventory</h2>
+<p>Table 10 Mechanism sketches</p>
 <div class="table-wrap"><table class="doc-table">
-<colgroup>
-<col style="width: 25%"/>
-<col style="width: 25%"/>
-<col style="width: 25%"/>
-<col style="width: 25%"/>
-</colgroup>
-<thead>
-<tr class="header">
-<th><strong>Artifact</strong></th>
-<th><strong>Responsibility</strong></th>
-<th><strong>Key property</strong></th>
-<th><strong>Dependency</strong></th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Unit-of-account sketch</td>
-<td>Internal accounting of the hypothetical protocol</td>
-<td>No sale, no yield, no ongoing mint; constants illustrative</td>
-<td>OpenZeppelin ERC20</td>
-</tr>
-<tr class="even">
-<td>HENTimelock</td>
-<td>Hold optional permissions, delay execution</td>
-<td>Proposer and executor roles configured by governance</td>
-<td>OpenZeppelin TimelockController</td>
-</tr>
-<tr class="odd">
-<td>HENGovernor</td>
-<td>Propose, vote, tally, queue</td>
-<td>No admin</td>
-<td>HENTimelock</td>
-</tr>
-<tr class="even">
-<td>Module registry</td>
-<td>Optional privacy and scaling activation</td>
-<td>Activation requires advance notice</td>
-<td>HENTimelock</td>
-</tr>
-</tbody>
+<colgroup><col style="width: 100%"/></colgroup>
+<tbody><tr><td>Mechanism sketches — illustrative, not deployable; no sale, no mint, no distribution.</td></tr></tbody>
 </table></div>
-<h2 id="token-contract">9.2 Unit-of-Account Contract</h2>
-<p>The sketch below shows how an internal accounting unit could be
-represented without any sale and without ongoing mint. It is schematic:
-constants are placeholders, no distribution occurs, and the code is not
-deployable. Whether such a unit should exist at all is a research
-question; this document does not propose to issue one.</p>
-<div class="code-figure"><div class="code-bar"><span class="code-badge">Schematic</span><span class="code-label">Illustrative logic · not deployable code</span></div><pre><code>// SPDX-License-Identifier: MIT
-pragma solidity ^0.8.20;
+<h2 id="governance-and-timelock">6.2 Governance and Timelock</h2>
+<div class="code-figure"><div class="code-bar"><span class="code-badge">Schematic</span><span class="code-label">Illustrative logic · not deployable code</span></div><pre><code>// Parameter placeholders only (illustrative, not deployable).
+// No deployment order is proposed.
 
-import "@openzeppelin/contracts/token/ERC20/ERC20.sol";
+struct GovernanceParams {
+    uint256 votingDelay;       // blocks
+    uint256 votingPeriod;      // blocks
+    uint256 executionGrace;    // seconds
+    uint256 proposalThreshold; // voting-power units
+}
 
-/// @title HEN unit-of-account sketch (illustrative, not deployable)
-/// @notice Internal accounting only: no sale, no yield, no ongoing mint.
-contract HEN is ERC20 {
-    /// @dev Placeholder; a real design would fix this at construction.
-    uint256 public constant TOTAL_UNITS = 0;
-
-    bool public sealed;
-
-    constructor() ERC20("HEN", "HEN") {}
-
-    /// @notice Optional one-time seal; no mint path afterwards
-    function seal() external {
-        require(!sealed, "already sealed");
-        sealed = true;
-    }
-
-    /// @notice Any holder may burn their own units
-    function burn(uint256 amount) external {
-        _burn(msg.sender, amount);
-    }
-}</code></pre><div class="code-note">For illustration only. This snippet is simplified, omits production safeguards and must not be deployed as-is. Independent audits, formal verification and simulation are required.</div></div>
-<p>The sketch deliberately omits supply distribution: it has no sale
-path, no allocation schedule and no mint after sealing. The separation
-between accounting and distribution is the point of interest here, not
-any particular quantity.</p>
-<h2 id="governance-and-timelock">9.3 Governance and Timelock</h2>
-<div class="code-figure"><div class="code-bar"><span class="code-badge">Schematic</span><span class="code-label">Illustrative logic · not deployable code</span></div><pre><code>// Deployment sequence (illustrative)
-HENTimelock timelock = new HENTimelock(
-    admin,            // temporary genesis admin; set to address(0) after handover
-    proposers,        // proposer set: the Governor
-    executors,        // executor: address(0) allows anyone to execute
-    48 hours          // minimum delay
-);
-
-HENGovernor governor = new HENGovernor(
-    hen, timelock,
-    1,                // voting delay in blocks
-    50400,            // voting period: 7 days at 12-second blocks
-    34560,            // execution grace: 4.8 days
-    proposalThreshold // 0.5% of voting power
-);
-
-// Handover: transfer timelock admin and proposer roles to the Governor,
-// then move token and distributor permissions to the timelock and renounce leftovers
-timelock.grantRole(PROPOSER_ROLE, address(governor));
-timelock.renounceRole(ADMIN_ROLE, admin);</code></pre><div class="code-note">For illustration only. This snippet is simplified, omits production safeguards and must not be deployed as-is. Independent audits, formal verification and simulation are required.</div></div>
-<p>The deployment order is itself part of the security design: deploy
-the timelock, then the Governor, then transfer each contract permission
-to the timelock and renounce the genesis admin. Any other order leaves a
-usable privilege window. After handover, publish a permission list
-naming each contract's owner, admin and executable roles for third-party
-review.</p>
-<h2 id="pre-launch-checklist">9.4 Pre-Launch Checklist</h2>
-<ul>
-<li>
-<p>Independent audits by multiple firms covering the unit-of-account,
-module and governance contracts, with full audit reports published.</p>
-</li>
-<li>
-<p>Formal verification of key invariants: constant accounting quantity,
-no post-seal mint, releasable amounts never exceeding the modelled pool,
-cumulative burn equal to the sum of event logs.</p>
-</li>
-<li>
-<p>Extended simulation including stress tests, fork drills, a full
-governance cycle and a permission handover drill.</p>
-</li>
-<li>
-<p>Versioned deployment scripts and parameter files; addresses and
-constructor arguments announced at least 72 hours in the proposal.</p>
-</li>
-<li>
-<p>A bug bounty programme covering contracts,
-clients and the consensus layer.</p>
-</li>
-<li>
-<p>Monitoring and alerting for large transfers, permission changes,
-abnormal burns, abnormal treasury spending and abnormal governance
-proposals.</p>
-</li>
-</ul>
-<h1 id="parameter-master-table-and-adjustable-boundaries">10 Parameter
+// Schematic relationship: a proposer set, a voter set and a delayed
+// executor. Roles and delays are parameters, not a deployment script.</code></pre><div class="code-note">Illustrative, not deployable; no deployment order is proposed. This snippet is simplified, omits production safeguards and must not be deployed as-is.</div></div>
+<p>Separation of proposal, approval and execution is the design point: a compromised proposer still waits out the delay, and holders have a window to react. How roles would be assigned in any hypothetical implementation is deliberately left open.</p>
+<h1 id="parameter-master-table-and-adjustable-boundaries">7 Parameter
 Control and Adjustable Boundaries</h1>
 <p>Parameter control is a design question, not a table of final values.
 This chapter describes how a hypothetical implementation could separate
 parameters into classes and how changes would be bounded. No numeric
 value is fixed here; all figures are placeholders for simulation.</p>
-<p>Table 13 Parameter classes and change rules</p>
+<p>Table 11 Parameter classes and change rules</p>
 <div class="table-wrap"><table class="doc-table">
 <colgroup>
 <col style="width: 25%"/>
@@ -1188,13 +861,13 @@ value is fixed here; all figures are placeholders for simulation.</p>
 <tbody>
 <tr class="odd">
 <td>Genesis-fixed</td>
-<td>Total quantity, burn destination, allocation shape</td>
+<td>Consensus constants, parameter ceilings</td>
 <td>No one</td>
 <td>Immutable; a change would define a different chain</td>
 </tr>
 <tr class="even">
 <td>Governance-adjustable</td>
-<td>Release cadence, burn rates, governance timing, treasury limits</td>
+<td>Release cadence, deduction rates, governance timing, pool limits</td>
 <td>Governance</td>
 <td>Proposal, notice period, vote, timelock</td>
 </tr>
@@ -1212,8 +885,7 @@ value is fixed here; all figures are placeholders for simulation.</p>
 </tr>
 </tbody>
 </table></div>
-<p>Parameters are coupled. Widening a release cadence without adjusting
-coupled burn or difficulty terms can push the modelled state outside its
+<p>Parameters are coupled. Widening a release cadence without adjusting coupled deduction or difficulty terms can push the modelled state outside its
 intended range, so any proposal should include a recomputed
 sensitivity table. The change process is: proposal, notice period,
 vote, timelock, effect. Consensus-sensitive changes additionally require
@@ -1222,91 +894,16 @@ distribution before and after. This raises proposal cost but keeps
 arbitrary tuning out of the process.</p>
 <p>One invariant should hold across every change: a reduction in a
 reward-like parameter may never be reversed into an increase beyond its
-pre-change value, and cumulative issuance-like quantities may never
+pre-change value, and cumulative release-like quantities may never
 exceed the modelled cap. Historical rounds are never recomputed.</p>
-<h1 id="development-roadmap">11 Development Roadmap</h1>
-<p>The roadmap is expressed relative to a hypothetical deployment at T0 rather than
-as fixed dates, to avoid false commitments as development and audit
-schedules move. Each phase has explicit exit conditions; without them
-the next phase does not start — a stronger quality constraint than a
-calendar.</p>
-<p>Table 14 Phases and exit conditions</p>
-<div class="table-wrap"><table class="doc-table">
-<colgroup>
-<col style="width: 25%"/>
-<col style="width: 25%"/>
-<col style="width: 25%"/>
-<col style="width: 25%"/>
-</colgroup>
-<thead>
-<tr class="header">
-<th><strong>Phase</strong></th>
-<th><strong>Time window</strong></th>
-<th><strong>Key deliverables</strong></th>
-<th><strong>Exit conditions</strong></th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Phase 0: preparation</td>
-<td>6–9 months before T0</td>
-<td>Contract sketches and audits, simulation, economic modelling,
-early research community</td>
-<td>No unresolved high-severity audit findings; simulations support
-parameter values; sustained simulation and review</td>
-</tr>
-<tr class="even">
-<td>Phase 1: hypothetical bring-up</td>
-<td>T0</td>
-<td>Base-chain bring-up, governance deployment, permission handover,
-monitoring</td>
-<td>Permission list published and third-party verified</td>
-</tr>
-<tr class="odd">
-<td>Phase 2: ecosystem and incentives</td>
-<td>T0 + 3–12 months</td>
-<td>Developer incentives, validator ecosystem expansion, explorer and
-SDK</td>
-<td>Claim contracts audited; validator count reaches the network
-resilience floor</td>
-</tr>
-<tr class="even">
-<td>Phase 3: privacy</td>
-<td>T0 + 12–24 months</td>
-<td>Optional shielded transfers, legal assessment, trusted setup</td>
-<td>Legal assessment passed; proof cost acceptable; activation proposal
-passed</td>
-</tr>
-<tr class="odd">
-<td>Phase 4: scaling</td>
-<td>T0 + 24–36 months</td>
-<td>ZK-Rollup prototype, cross-layer exit mechanisms</td>
-<td>Sequencer decentralization design settled; cross-layer exit stress
-tests passed</td>
-</tr>
-<tr class="even">
-<td>Long term</td>
-<td>After T0 + 36 months</td>
-<td>Parameter optimisation, cross-chain interoperability,
-treasury-funded ecosystem projects</td>
-<td>Annual governance review</td>
-</tr>
-</tbody>
-</table></div>
-<p>The ordering follows one logic: reduce irreversible risk first, add
-capability later. Permission handover and any irreversible action cannot
-be undone once executed, so they sit in Phase 1 tied to permission-list
-verification; privacy and scaling are deferrable
-enhancements placed after ecosystem stability, avoiding early
-consumption of resources on complexity.</p>
-<h1 id="security-risks-and-compliance">12 Security, Risks and
+<h1 id="security-risks-and-compliance">8 Security, Risks and
 Compliance</h1>
-<h2 id="risk-matrix">12.1 Risk Matrix</h2>
+<h2 id="risk-matrix">8.1 Risk Matrix</h2>
 <p>Risk disclosure is not a disclaimer exercise but a way for
 participants to see which risks are handled, which are only mitigated
 and which cannot be removed. The matrix grades risks by impact and
 likelihood and separates mitigation from residual risk.</p>
-<p>Table 15 Principal risks and mitigations</p>
+<p>Table 12 Principal risks and mitigations</p>
 <div class="table-wrap"><table class="doc-table" style="width:100%;">
 <colgroup>
 <col style="width: 16%"/>
@@ -1332,13 +929,13 @@ likelihood and separates mitigation from residual risk.</p>
 <td>Code defect, dependency flaw, reentrancy or integer issue</td>
 <td>Fund loss; incorrect accounting</td>
 <td>High</td>
-<td>Multiple audits, formal verification, bug bounty, caps</td>
+<td>Multiple audits, formal verification, review programme, caps</td>
 <td>Zero-day exploits may still cause loss</td>
 </tr>
 <tr class="even">
 <td>Economic model imbalance</td>
-<td>Poorly set release and burn parameters</td>
-<td>Inflation or deflation deviates; incentives fail</td>
+<td>Poorly set release and deduction parameters</td>
+<td>Accounting drift; incentives fail</td>
 <td>Medium-high</td>
 <td>Adjustable parameters, simulation gate, annual review</td>
 <td>Simulation cannot capture real market behaviour</td>
@@ -1346,7 +943,7 @@ likelihood and separates mitigation from residual risk.</p>
 <tr class="odd">
 <td>Governance attack</td>
 <td>Whale collusion, borrowed voting power, proposal spam</td>
-<td>Adverse proposals pass; treasury misuse</td>
+<td>Adverse proposals pass; common-pool misuse</td>
 <td>Medium</td>
 <td>Quorum, timelock, bond, snapshot voting</td>
 <td>Large holders retain outsized influence</td>
@@ -1369,7 +966,7 @@ likelihood and separates mitigation from residual risk.</p>
 </tr>
 <tr class="even">
 <td>Liquidity and market</td>
-<td>Thin market making, large sells, exchange delisting</td>
+<td>Thin participation, large disposals, exchange access limits</td>
 <td>Severe price swings; wider slippage</td>
 <td>High</td>
 <td>No market commitments; disclosure only</td>
@@ -1379,9 +976,9 @@ likelihood and separates mitigation from residual risk.</p>
 <td>Regulatory reclassification</td>
 <td>A jurisdiction treats the token as a security or restricted payment
 instrument</td>
-<td>Trading restrictions, delistings, higher compliance cost</td>
+<td>Trading restrictions, access limits, higher compliance cost</td>
 <td>Medium-high</td>
-<td>No yield promise, proactive disclosure, legal review</td>
+<td>No return promise, proactive disclosure, legal review</td>
 <td>Classification rests with regulators</td>
 </tr>
 <tr class="even">
@@ -1389,18 +986,18 @@ instrument</td>
 <td>Project exits after genesis; governance stalls</td>
 <td>Upgrade stagnation; grants interrupted</td>
 <td>Medium</td>
-<td>Permission handover list, developer incentives, treasury grants</td>
+<td>Permission list, incentive design, common-pool grants</td>
 <td>Low participation reduces decision efficiency</td>
 </tr>
 </tbody>
 </table></div>
-<h2 id="security-measures">12.2 Security Measures</h2>
+<h2 id="security-measures">8.2 Security Measures</h2>
 <p>Security measures are organised before, during and after, rather than
 relying on audits alone. Before: multiple independent audits, formal
 verification of key invariants, sustained simulation and phased
 launch. During: real-time monitoring of large transfers, permission
-changes, abnormal burns and treasury spending, threshold alerting and an
-emergency governance channel. After: bug bounties, incident disclosure,
+changes, abnormal deductions and pool spending, threshold alerting and an
+emergency governance channel. After: a review programme, incident disclosure,
 parameter rollback and governance review.</p>
 <p>It should be explicit that HEN uses no upgradeable proxy. This is a
 choice with costs: it removes the possibility of an administrator
@@ -1409,69 +1006,18 @@ flaw, leaving migration to a new contract with state transfer as the
 only remedy. Contract design must therefore minimize the immutable
 surface and isolate the adjustable surface in separate contracts so that
 migration impact stays bounded.</p>
-<h2 id="compliance">12.3 Compliance</h2>
-<p>The legal characterisation of tokens differs materially across
-jurisdictions. Some may treat it as a security, a payment instrument, a
-commodity or a virtual asset, and the classification directly affects
-issuance, trading, custody and taxation. This paper constitutes no offer
-of securities, no solicitation of investment and no investment advice in
-any jurisdiction, and does not undertake to help any party circumvent
-local law.</p>
-<p>Participants should attend to four compliance obligations: securities
-and offering rules; anti-money-laundering and
-counter-terrorist-financing requirements, especially for custody,
-exchange and cross-border transfers; tax reporting, since the treatment
-of staking rewards, trading gains and incentive income differs by
-jurisdiction; and sanctions and export-control screening. The protocol
-embeds no identity verification, and custodial services must complete
-their own compliance review.</p>
-<p>The compliance boundary of the privacy feature deserves note:
-optional shielded transfers in Phase 2 may attract stricter scrutiny, so
-the feature is off by default, requires governance activation, and
-requires a published legal assessment before activation. This does not
-eliminate all compliance risk, but it prevents the protocol from
-launching with a high-risk capability built in.</p>
-<h1 id="disclaimer">13 Disclaimer</h1>
-<ul>
-<li>
-<p>This paper explains technical design and the economic model. It is
-not investment, legal, tax or accounting advice, and constitutes no
-offer, invitation or commitment of any kind.</p>
-</li>
-<li>
-<p>HEN is the protocol's native unit of account and incentive. Its value
-is determined entirely by market supply and demand; the issuer makes no
-commitment regarding price, yield, buyback or liquidity.</p>
-</li>
-<li>
-<p>Mining, holding, trading, delegating or governing all carry the risk
-of partial or total loss of principal, including but not limited to
-contract flaws, consensus attacks, regulatory change and market
-volatility.</p>
-</li>
-<li>
-<p>Figures, projections, schedules and parameter ranges in this paper
-are design recommendations or scenario assumptions, not forecasts; final
-values follow actual deployment, on-chain governance decisions and
-community consensus.</p>
-</li>
-<li>
-<p>Users are responsible for ensuring their conduct complies with the
-laws and regulations of their jurisdiction, including securities,
-anti-money-laundering, sanctions and tax rules; consequences of
-non-compliant use rest with the user.</p>
-</li>
-<li>
-<p>The authors, contributors and affiliates accept no liability for any
-direct or indirect loss arising from use of this document or
-participation in the network.</p>
-</li>
-<li>
-<p>This document is released under the MIT licence; discussion, audit
-and contributions are welcome, and any derivative must clearly state
-that it is unofficial.</p>
-</li>
-</ul>
+<h2 id="compliance">8.3 Compliance</h2>
+<p>This document makes no offer in any jurisdiction and does not assist in circumventing local law.</p>
+<h1 id="disclaimer">9 Disclaimer</h1>
+<p>This document describes a mechanism-design exercise. It is not
+investment, legal, tax or accounting advice, and constitutes no offer,
+invitation or commitment of any kind. No token, allocation, airdrop,
+whitelist or role is offered. Any "amount", "unit" or "supply" mentioned
+is internal accounting notation for a hypothetical protocol only; no
+network is running and no deployment is committed. Figures, ranges and
+comparisons are design proposals and open questions, not forecasts or
+schedules. Released under the MIT licence; discussion, review and
+documentation contributions are welcome.</p>
 <h1 id="appendix-a-glossary">Appendix A Glossary</h1>
 <p>Table A.1 Terms and definitions</p>
 <div class="table-wrap"><table class="doc-table">
@@ -1486,16 +1032,6 @@ that it is unofficial.</p>
 </tr>
 </thead>
 <tbody>
-<tr class="odd">
-<td>Genesis burn</td>
-<td>One-off burn executed immediately after the genesis block into an
-irreversible burn address</td>
-</tr>
-<tr class="even">
-<td>Burn address</td>
-<td>An address without a private key, so tokens sent there can never
-circulate again</td>
-</tr>
 <tr class="odd">
 <td>Valid longest chain</td>
 <td>The chain with the greatest cumulative work among those satisfying
@@ -1516,11 +1052,6 @@ obtain excess weight</td>
 <td>Measurement over a recent period, with older data discounted by a
 decay coefficient</td>
 </tr>
-<tr class="odd">
-<td>Merkle claim</td>
-<td>Allocations committed to a Merkle tree and claimed by users with
-proofs</td>
-</tr>
 <tr class="even">
 <td>Timelock</td>
 <td>A mechanism that forces a delay before a governance decision
@@ -1530,10 +1061,6 @@ executes</td>
 <td>Quorum</td>
 <td>Minimum participating voting weight required for a proposal to be
 valid</td>
-</tr>
-<tr class="even">
-<td>Idle burn</td>
-<td>Annual burn applied to the portion of the treasury left unspent</td>
 </tr>
 <tr class="odd">
 <td>Optional shielded transfer</td>
@@ -1550,10 +1077,10 @@ than it yields</td>
 Relationship to the Research Document</h1>
 <p>This paper is the mechanism-design layer: it describes how a
 hypothetical protocol could order transactions, bound parameters,
-release or burn an internal accounting unit, and how such choices could
+release or bound an internal accounting unit, and how such choices could
 be verified. It does not elaborate the steady-state ledger structure, the
-full game-theoretic analysis of the hybrid consensus or the metrics
-framework for circulating-state monitoring. Those belong to a separate
+full game-theoretic analysis of the hybrid consensus or the state-monitoring metrics
+framework. Those belong to a separate
 research document; the relationship is parallel rather than substitutive
 — the paper provides executable rules, the research document provides
 their rationale and direction for improvement.</p>

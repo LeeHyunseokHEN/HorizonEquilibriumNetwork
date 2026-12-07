@@ -22,8 +22,7 @@ Research stage: design documents and simulations only; no implementation, no run
 ├── security.html           # Design and documentation review notes
 ├── assets/
 │   ├── style.css
-│   ├── app.js
-│   └── media/media/        # Figure used by the design document
+│   └── app.js
 ├── downloads/              # Mechanism Design (.docx)
 ├── CONTRIBUTING.md
 ├── SECURITY.md

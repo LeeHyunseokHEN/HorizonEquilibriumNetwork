@@ -51,7 +51,7 @@
 <a class="toc-l2" href="#governance-parameters">4.2 Governance Parameters</a>
 <a class="toc-l2" href="#proposal-lifecycle">4.3 Proposal Lifecycle</a>
 <a class="toc-l2" href="#governance-attack-surface">4.4 Governance Attack Surface</a>
-<a class="toc-l1" href="#zero-knowledge-proof-phased-roadmap">5 Zero-Knowledge Proof Phased Roadmap</a>
+<a class="toc-l1" href="#zero-knowledge-proof-phased-roadmap">5 Zero-Knowledge Proof: Open Questions</a>
 <a class="toc-l1" href="#core-smart-contract-architecture">6 Core Smart Contract Architecture</a>
 <a class="toc-l2" href="#contract-inventory">6.1 Contract Inventory</a>
 <a class="toc-l2" href="#governance-and-timelock">6.2 Governance and Timelock</a>
@@ -104,12 +104,11 @@ disappear; it places them all inside a public governance process and
 lengthens the visibility period of decisions so that participants have
 time to react before an outcome takes effect.</p>
 <h2 id="positioning">1.2 Positioning</h2>
-<p>Functionally, HEN is a general-purpose value settlement design.
-Institutionally, it is a rule system for long-horizon accounting and
-incentive balance. In terms of
-power structure, it is a protocol layer that transfers control to the
-community soon after genesis. These three statements translate into the
-four positioning dimensions below.</p>
+<p>Functionally, HEN is a design for a hypothetical transaction-ordering
+protocol. Institutionally, it is a rule system for long-horizon accounting
+and parameter control. In terms of power structure, no permanent operator
+role is assumed. These statements translate into the four positioning
+dimensions below.</p>
 <p>Table 1 Positioning dimensions</p>
 <div class="table-wrap"><table class="doc-table">
 <colgroup>
@@ -194,10 +193,9 @@ cliff-edge drop in security budget</td>
 </tr>
 <tr class="odd">
 <td>Long-term project control</td>
-<td>Team holdings, advisor stakes, upgradeable proxies and multisig
+<td>Team holdings, advisor stakes, upgradeable proxies and shared-key
 backdoors amount to de facto control</td>
-<td>No team or advisor stake; control assumed to be renounced after
-genesis</td>
+<td>No team or advisor stake; no permanent operator role is assumed</td>
 <td>Early ecosystem momentum is weaker and depends on community
 self-organization</td>
 </tr>
@@ -214,9 +212,9 @@ responsiveness</td>
 <td>Privacy and scaling shipped at once</td>
 <td>A production network is a complex system with a large attack surface, high audit
 cost and difficult fault isolation</td>
-<td>Three phases: stabilize the base layer, then optional shielded
-transfers, then ZK-Rollup</td>
-<td>Privacy and scaling arrive later and early UX is limited</td>
+<td>Privacy and scaling are kept as separate open questions, not a staged
+plan</td>
+<td>Both remain unresolved</td>
 </tr>
 </tbody>
 </table></div>
@@ -243,7 +241,7 @@ to check specific values should use the parameter table in Section 7.</p>
 this paper is judged. When mechanisms conflict, the following precedence
 applies: principal and rules first &gt; minimized governance privilege
 &gt; automation over manual intervention &gt; verifiable accounting &gt;
-phased delivery &gt; public auditability. This precedence itself must
+modular delivery &gt; public auditability. This precedence itself must
 remain stable under governance, otherwise the principles lose their
 binding force.</p>
 <p>Table 3 Principles and where they bind</p>
@@ -273,10 +271,10 @@ claim window has a bounded minimum in the model</td>
 </tr>
 <tr class="even">
 <td>Minimized governance privilege</td>
-<td>After genesis the project retains no long-term privilege; the common pool is controlled only by the timelock</td>
-<td>Ownership renounced or transferred to the timelock; genesis multisig
-used only as transition</td>
-<td>On-chain permission query plus transfer script records</td>
+<td>No permanent operator role is assumed; permissions, where they
+exist, sit behind a timelock</td>
+<td>No privileged role beyond the governed timelock</td>
+<td>On-chain permission state is queryable</td>
 </tr>
 <tr class="odd">
 <td>Automation over manual intervention</td>
@@ -295,23 +293,22 @@ event log</td>
 <td>Aggregate event logs and reconcile against balances</td>
 </tr>
 <tr class="odd">
-<td>Phased delivery</td>
-<td>Stabilize the base layer before adding privacy and scaling</td>
-<td>ZK modules disabled by default and activated by governance
-proposal</td>
-<td>Module switch state and activation proposals are queryable</td>
+<td>Modular delivery</td>
+<td>Privacy and scaling are studied as separate modules</td>
+<td>No module is assumed to be enabled</td>
+<td>Module state is queryable</td>
 </tr>
 <tr class="even">
 <td>Public auditability</td>
 <td>Parameters, code and accounting records are open to third-party verification</td>
-<td>Parameter tables, contract sources, deployment scripts and audit
-reports published</td>
-<td>Third-party recomputation against audit reports</td>
+<td>Parameter tables, code and accounting records open to third-party
+review</td>
+<td>Third-party recomputation against the records</td>
 </tr>
 </tbody>
 </table></div>
 <p>The principles are in tension, and this tension recurs during
-implementation. Take automation versus phased delivery: writing every
+implementation. Take automation versus modular delivery: writing every
 rule rigidly into contracts means later privacy and scaling modules
 require a hard fork, while keeping many upgrade hooks returns to the old
 problem of centralized control. HEN limits the upgradeable surface: only
@@ -326,7 +323,7 @@ to the incentive distribution step (incentive scoring) and introduces no
 global identity system, accepting that some incentive may reach sybil
 addresses and offsetting that loss through window recycling and
 subsequent governance deductions.</p>
-<p><strong>Open question.</strong> Security budget and incentive balance are treated as open design questions; no treasury, burn schedule or release schedule is specified.</p>
+<p><strong>Open question.</strong> Security budget and incentive questions are treated as open design questions; no treasury, burn schedule or release schedule is specified.</p>
 <h1 id="network-architecture-and-consensus-mechanism">3 Network
 Architecture and Consensus Mechanism</h1>
 <h2 id="layered-model">3.1 Layered Model</h2>
@@ -527,8 +524,8 @@ hashpower distribution.</p>
 <li>
 <p>Long-range reorganization. A newly joined node without a
 weak-subjectivity checkpoint can be deceived by a cheaply constructed
-long chain. The mitigation is periodic checkpoints signed by the
-validator set, at the cost of a weak centralization assumption.</p>
+long chain. The mitigation is periodic checkpoints signed by a fixed
+signer set, at the cost of a weak centralization assumption.</p>
 </li>
 <li>
 <p>Weight farming. Long-term low-intensity participation followed by
@@ -594,12 +591,6 @@ timelock, giving holders a window to respond.</p>
 <td>Category weights, crediting of review results</td>
 <td>Timelock</td>
 <td>Single credit ≤2% of pool balance</td>
-</tr>
-<tr class="even">
-<td>Common pool</td>
-<td>Spending, deductions</td>
-<td>Timelock</td>
-<td>5% per proposal, 20% per year</td>
 </tr>
 <tr class="odd">
 <td>Module registry</td>
@@ -668,9 +659,8 @@ timelock, giving holders a window to respond.</p>
 <p>Parameters interact. A higher quorum reduces the risk of minority
 capture but makes proposals harder to pass and risks governance
 paralysis; a longer voting period aids deliberation but slows response
-to market change. The recommendation is looser parameters for the first
-two years after genesis (0.5% threshold, 2% quorum), tightened gradually
-once a delegation ecosystem forms.</p>
+to market change. The recommendation is looser parameters initially (0.5% threshold,
+2% quorum), tightened gradually as participation broadens.</p>
 <h2 id="proposal-lifecycle">4.3 Proposal Lifecycle</h2>
 <p>A proposal passes through submission, announcement, voting, locking
 and execution, each with explicit time limits and observable states.
@@ -736,72 +726,23 @@ ineffective</td>
 </tr>
 </tbody>
 </table></div>
-<h1 id="zero-knowledge-proof-phased-roadmap">5 Zero-Knowledge Proof
-Phased Roadmap</h1>
-<p>Zero-knowledge capability follows a stabilize-then-enhance order.
-A production launch depends on no ZK module; privacy and scaling are upgrade
-options that governance may activate later, and activation does not alter accounting rules.</p>
-<p>Table 9 Three-phase zero-knowledge roadmap</p>
-<div class="table-wrap"><table class="doc-table">
-<colgroup>
-<col style="width: 20%"/>
-<col style="width: 20%"/>
-<col style="width: 20%"/>
-<col style="width: 20%"/>
-<col style="width: 20%"/>
-</colgroup>
-<thead>
-<tr class="header">
-<th><strong>Phase</strong></th>
-<th><strong>Objective</strong></th>
-<th><strong>Technology</strong></th>
-<th><strong>Activation conditions</strong></th>
-<th><strong>Main risks</strong></th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Phase 1: none</td>
-<td>Stabilize the base chain, token economy, governance and
-security</td>
-<td>None</td>
-<td>Stable reference operation; audits complete</td>
-<td>No additional risk</td>
-</tr>
-<tr class="even">
-<td>Phase 2: optional shielded transfers</td>
-<td>Offer optional transaction privacy</td>
-<td>zk-SNARKs (PLONK-style constructions)</td>
-<td>Trusted setup complete; legal assessment passed; governance
-activation</td>
-<td>Privacy features restricted in some jurisdictions; proof generation
-cost affects UX</td>
-</tr>
-<tr class="odd">
-<td>Phase 3: ZK-Rollup scaling</td>
-<td>Raise throughput and lower per-transaction cost</td>
-<td>zk-SNARKs primary; zk-STARKs feasibility assessed</td>
-<td>Sequencer decentralization design settled; cross-layer exit
-mechanisms validated</td>
-<td>Sequencer centralization; cross-layer fund safety</td>
-</tr>
-</tbody>
-</table></div>
-<p>The choice favours mature zk-SNARKs (PLONK-style schemes) because
-small proof size and low on-chain verification cost make them suitable
-bases for optional privacy and Rollups, while zk-STARKs feasibility is
-assessed in parallel — their advantage is no trusted setup, at the cost
-of larger proofs and higher verification cost. Final selection follows
-measured data; this paper presumes no conclusion.</p>
-<p>Phase 2 requires an explicit compliance boundary. Shielded transfers
-are treated as high-risk in many jurisdictions and may trigger market-access
-restrictions, AML review or outright restriction. The feature is therefore
-optional: off by default and user-activated; the protocol provides a
-compliance disclosure interface so that custodial services can declare
-non-support; a legal assessment must precede activation and its
-conclusions published in the activation proposal. This arrangement
-lowers overall compliance risk at the cost of limited privacy
-coverage.</p>
+<h1 id="zero-knowledge-proof-phased-roadmap">5 Zero-Knowledge Proof:
+Open Questions</h1>
+<p>Whether zero-knowledge proofs belong in the design at all remains an
+open question. This section records the question rather than a delivery
+sequence; no introduction order or activation condition is proposed.</p>
+<p>The first question is the proof construction. zk-SNARKs offer small
+proofs and low verification cost, but many constructions depend on a
+trusted setup whose ceremony is itself a governance and credibility
+problem. zk-STARKs avoid the trusted setup, at the cost of larger proofs
+and higher verification cost. The trade-off cannot be settled without
+measured data on proof generation time, verification cost and proof size
+under realistic workloads.</p>
+<p>The second question is scope. Proofs could serve privacy, could serve
+scaling, or could be left out entirely, and each choice carries different
+costs in auditability, disclosure and legal clarity. None of these
+questions is resolved here; they are recorded as directions for further
+research rather than planned features.</p>
 <h1 id="core-smart-contract-architecture">6 Core Smart Contract
 Architecture</h1>
 <p>The code below illustrates logic and implementation paths rather than
@@ -817,7 +758,7 @@ simulation and review before any use.</p><div class="audit-callout">
 <p>The contract snippets in this section are <strong>illustrative, simplified and non-deployable</strong>. They omit production safeguards and must not be deployed as-is. Any real deployment requires multiple independent audits, formal verification of key invariants, and extended simulation and review.</p>
 </div>
 <h2 id="contract-inventory">6.1 Contract Inventory</h2>
-<p>Table 10 Mechanism sketches</p>
+<p>Table 9 Mechanism sketches</p>
 <div class="table-wrap"><table class="doc-table">
 <colgroup><col style="width: 100%"/></colgroup>
 <tbody><tr><td>Mechanism sketches — illustrative, not deployable; no sale, no mint, no distribution.</td></tr></tbody>
@@ -842,7 +783,7 @@ Control and Adjustable Boundaries</h1>
 This chapter describes how a hypothetical implementation could separate
 parameters into classes and how changes would be bounded. No numeric
 value is fixed here; all figures are placeholders for simulation.</p>
-<p>Table 11 Parameter classes and change rules</p>
+<p>Table 10 Parameter classes and change rules</p>
 <div class="table-wrap"><table class="doc-table">
 <colgroup>
 <col style="width: 25%"/>
@@ -903,7 +844,7 @@ Compliance</h1>
 participants to see which risks are handled, which are only mitigated
 and which cannot be removed. The matrix grades risks by impact and
 likelihood and separates mitigation from residual risk.</p>
-<p>Table 12 Principal risks and mitigations</p>
+<p>Table 11 Principal risks and mitigations</p>
 <div class="table-wrap"><table class="doc-table" style="width:100%;">
 <colgroup>
 <col style="width: 16%"/>
@@ -983,29 +924,32 @@ instrument</td>
 </tr>
 <tr class="even">
 <td>Operational continuity</td>
-<td>Project exits after genesis; governance stalls</td>
-<td>Upgrade stagnation; grants interrupted</td>
+<td>Participants disengage; governance stalls</td>
+<td>Decisions slow; work stalls</td>
 <td>Medium</td>
-<td>Permission list, incentive design, common-pool grants</td>
+<td>Permission list, incentive design, review cadence</td>
 <td>Low participation reduces decision efficiency</td>
 </tr>
 </tbody>
 </table></div>
 <h2 id="security-measures">8.2 Security Measures</h2>
-<p>Security measures are organised before, during and after, rather than
-relying on audits alone. Before: multiple independent audits, formal
-verification of key invariants, sustained simulation and phased
-launch. During: real-time monitoring of large transfers, permission
-changes, abnormal deductions and pool spending, threshold alerting and an
-emergency governance channel. After: a review programme, incident disclosure,
-parameter rollback and governance review.</p>
-<p>It should be explicit that HEN uses no upgradeable proxy. This is a
-choice with costs: it removes the possibility of an administrator
-quietly changing logic, but it also prevents hot-fixing a discovered
-flaw, leaving migration to a new contract with state transfer as the
-only remedy. Contract design must therefore minimize the immutable
-surface and isolate the adjustable surface in separate contracts so that
-migration impact stays bounded.</p>
+<p>At the design level, five threats are treated explicitly.
+<strong>Forks and reorganisations</strong> are bounded by the
+longest-chain validity rules and by confirmation-depth guidance.
+<strong>Double spending</strong> is addressed by the same work-based
+ordering, with the residual cost of large-hashpower concentration.
+<strong>Signature bypass</strong> is addressed by requiring signature
+verification before a transaction enters the mempool and again before it
+is included in a block. <strong>Denial of service</strong> is addressed
+through fee and size limits and bounded validation work per block.
+<strong>Sybil and weight farming</strong> are addressed by behaviour
+weight that cannot be bought or transferred and by sliding-window
+measurement.</p>
+<p>No upgradeable proxy is assumed. This removes the possibility of an
+administrator quietly changing logic, but it also removes hot-fixing;
+migration to a new contract with state transfer would be the only remedy.
+Contract design should therefore minimise the immutable surface and
+isolate adjustable parameters.</p>
 <h2 id="compliance">8.3 Compliance</h2>
 <p>This document makes no offer in any jurisdiction and does not assist in circumventing local law.</p>
 <h1 id="disclaimer">9 Disclaimer</h1>

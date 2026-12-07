@@ -4,10 +4,10 @@ Research design document for a hypothetical protocol, HEN (Horizon Equilibrium N
 
 ## Documents
 
-| Document | Web |
-|---|---|
-| Mechanism Design — research design document (EN) | [whitepaper.html](whitepaper.html) |
-| Design and Documentation Review Notes (EN) | [security.html](security.html) |
+| Document | Web | Download |
+|---|---|---|
+| Mechanism Design — research design document (EN) | [whitepaper.html](whitepaper.html) | [.docx](downloads/HEN-Mechanism-Design-v2.3-EN.docx) |
+| Design and Documentation Review Notes (EN) | [security.html](security.html) | — |
 
 ## Status
 
@@ -24,6 +24,7 @@ Research stage: design documents and simulations only; no implementation, no run
 │   ├── style.css
 │   ├── app.js
 │   └── media/media/        # Figure used by the design document
+├── downloads/              # Mechanism Design (.docx)
 ├── CONTRIBUTING.md
 ├── SECURITY.md
 ├── LICENSE

@@ -5,23 +5,22 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light only">
 <meta name="theme-color" content="#0a2540">
-<title>Security Vulnerability Disclosure — HEN</title>
-<meta name="description" content="HEN security vulnerability disclosure statement (English edition).">
+<title>Design and Documentation Review Notes — HEN</title>
+<meta name="description" content="How comments on the HEN research design and documentation are received, triaged and recorded.">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%230a2540'/><path d='M18 20v24M46 20v24M18 32h28' stroke='%2338bdf8' stroke-width='5' stroke-linecap='round'/></svg>">
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
 <header class="site-header">
   <div class="wrap header-inner">
-    <a class="brand" href="index.html" aria-label="HEN Documentation">
+    <a class="brand" href="index.html" aria-label="HEN Research Design">
       <span class="brand-mark"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M18 20v24M46 20v24M18 32h28" stroke="currentColor" stroke-width="6" stroke-linecap="round"/></svg></span>
       <span class="brand-text"><strong>HEN</strong><small>Horizon Equilibrium Network</small></span>
     </a>
     <nav class="main-nav" aria-label="Main">
       <a href="index.html" >Home</a>
-      <a href="whitepaper.html" >Whitepaper</a>
-      <a href="security.html" class="active">Security</a>
-      <a href="deployment.html" >Deployment</a>
+      <a href="whitepaper.html" >Mechanism Design</a>
+      <a href="security.html" class="active">Review Notes</a>
     </nav>
   </div>
 </header>
@@ -29,36 +28,35 @@
 <main class="narrow-layout">
   <article class="doc security-doc">
     <header class="doc-hero">
-      <span class="eyebrow">Security · English edition</span>
-      <h1>Security Vulnerability Disclosure Statement</h1>
-      <p class="doc-sub">Horizon Equilibrium Network (HEN)</p>
+      <span class="eyebrow">Document review · English</span>
+      <h1>Design and Documentation Review Notes</h1>
+      <p class="doc-sub">Horizon Equilibrium Network (HEN) — research design</p>
       <div class="doc-meta">
-        <span>Version 1.0</span><span>2026-11-29</span><span>Status: Public</span>
+        <span>Version 1.0</span><span>2026-12-02</span><span>Status: Public</span>
       </div>
     </header>
     <div class="notice">
-      <strong>Private reporting first.</strong> To protect testnet node operators, user assets and protocol integrity, please report high-risk or unfixed vulnerabilities through the private channel rather than public issues or social channels. Security reports: <a href="mailto:achievedevelopdecision@proton.me">achievedevelopdecision@proton.me</a>.
+      <strong>Research document, not a running system.</strong> There is no implementation and no deployed network, so there is no vulnerability-reporting or security-advisory channel. Comments on the design and documentation are welcome through public issues, or by email at <a href="mailto:achievedevelopdecision@proton.me">achievedevelopdecision@proton.me</a>.
     </div>
     <div class="doc-body sec-body">
       <section class="sec-block" id="sec-1">
   <div class="sec-num">1</div>
-  <div class="sec-content"><h2>Disclosure Principles</h2><p>To protect testnet node operators, user assets and protocol integrity, if you discover a high-risk or as-yet-unfixed security vulnerability — for example a consensus fork or double-spend, a state-rollback bypass, a signature-verification flaw, a P2P remote denial-of-service or DoS amplification, a conditional-transaction fail-closed bypass, or an anomaly in destruction or ledger conservation — please use the private disclosure channel first. Do not post exploitable attack payloads or details of unfixed vulnerabilities in public issues, discussion forums or social channels.</p></div>
+  <div class="sec-content"><h2>Scope of Review</h2><p>Review covers the research design and its documentation: internal consistency, clarity of the proposed mechanisms, correctness of the reasoning, validity of cross-references, and whether a stated assumption is made explicit. There is no running system to test, and no claim of a deployable implementation is made.</p></div>
 </section><section class="sec-block" id="sec-2">
   <div class="sec-num">2</div>
-  <div class="sec-content"><h2>Suggested Disclosure Content</h2><p>When reporting a vulnerability, please provide the following information as far as possible so that the issue can be reproduced quickly and its impact assessed:</p><ul class='sec-list'><li><strong>Vulnerability summary and severity assessment:</strong> the affected modules, protocol rules or interface paths.</li><li><strong>Affected version / commit:</strong> the code version tag or commit hash.</li><li><strong>Environment and reproduction steps:</strong> operating system, Go version, node topology, and the minimal reproducible steps or test cases.</li><li><strong>Potential impact and remediation suggestions:</strong> the possible impact on ledger consistency, node availability or economic rules, together with suggested remediation approaches.</li></ul></div>
+  <div class="sec-content"><h2>How to Submit a Comment</h2><p>When commenting, please include the following so that the point can be checked quickly:</p><ul class='sec-list'><li><strong>Document and section:</strong> the chapter, section or table being discussed.</li><li><strong>The issue:</strong> what appears inconsistent, unclear or incorrect.</li><li><strong>Suggested correction:</strong> the revised wording or reasoning, with any supporting reference.</li><li><strong>Scope note:</strong> whether the comment concerns design logic, documentation only, or a proposed simulation.</li></ul></div>
 </section><section class="sec-block" id="sec-3">
   <div class="sec-num">3</div>
-  <div class="sec-content"><h2>Response and Public Disclosure Timeline</h2><ul class='sec-list'><li><strong>Acknowledgement and triage:</strong> confirm receipt as soon as possible after receiving the report, and assess severity and scope of impact.</li><li><strong>Fix and verification:</strong> after completing the remediation patch and regression / adversarial testing, coordinate the release of a security advisory and upgrade instructions.</li><li><strong>Public disclosure:</strong> we recommend publicly disclosing complete technical details only after the remediation patch has been released and node operators have been given a reasonable upgrade window.</li></ul></div>
+  <div class="sec-content"><h2>How Comments Are Handled</h2><ul class='sec-list'><li><strong>Receipt:</strong> the comment is recorded with its document reference.</li><li><strong>Triage:</strong> the point is classified as a documentation fix, a design question or a simulation topic.</li><li><strong>Record:</strong> the outcome is recorded in the issue or, where appropriate, in a revision note. No timeline for changes is promised.</li></ul></div>
 </section><section class="sec-block" id="sec-4">
   <div class="sec-num">4</div>
-  <div class="sec-content"><h2>Testnet Security Boundary Reminder</h2><p>The current testnet is in a phase of continuous research and engineering validation. Do not use mainnet production funds or high-security production keys on the testnet.</p></div>
+  <div class="sec-content"><h2>Contact</h2><p>Document comments may also be sent to <a href="mailto:achievedevelopdecision@proton.me">achievedevelopdecision@proton.me</a>. This address is for review correspondence only; it is not a vulnerability-reporting or security-disclosure channel.</p></div>
 </section>
-      <p class="licence-note">Released under the MIT licence. Private reports: <a href="mailto:achievedevelopdecision@proton.me">achievedevelopdecision@proton.me</a>.</p>
+      <p class="licence-note">Released under the MIT licence. Review correspondence: <a href="mailto:achievedevelopdecision@proton.me">achievedevelopdecision@proton.me</a>.</p>
     </div>
     <div class="doc-end">
-      <a class="btn btn-primary" href="downloads/HEN-Security-Vulnerability-Disclosure-EN.docx">Download English .docx</a>
-      <a class="btn btn-ghost" href="downloads/HEN-Security-Vulnerability-Disclosure-ZH.docx">Original Chinese .docx</a>
-      <a class="btn btn-ghost" href="mailto:achievedevelopdecision@proton.me">Email security contact</a>
+      <a class="btn btn-primary" href="index.html">Back to research portal</a>
+      <a class="btn btn-ghost" href="mailto:achievedevelopdecision@proton.me">Email review contact</a>
     </div>
   </article>
 </main>
@@ -66,8 +64,8 @@
 <footer class="site-footer">
   <div class="wrap footer-inner">
     <div class="foot-brand"><strong>HEN</strong> · Horizon Equilibrium Network</div>
-    <p>Released under the MIT licence. Documents are provided for information only and constitute no offer or investment advice.</p>
-    <p class="foot-links"><a href="whitepaper.html">Whitepaper v2.3</a><span>·</span><a href="security.html">Security Disclosure</a><span>·</span><a href="downloads/HEN-Whitepaper-v2.3-EN.docx">Download .docx</a></p>
+    <p>Released under the MIT licence. Research design documents only; no implementation, no running network and no token offered.</p>
+    <p class="foot-links"><a href="whitepaper.html">Mechanism Design</a><span>·</span><a href="security.html">Review Notes</a></p>
   </div>
 </footer>
 <script src="assets/app.js"></script>

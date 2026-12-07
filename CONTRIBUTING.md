@@ -1,22 +1,24 @@
-# Contributing to HEN documentation
+# Contributing to HEN research documentation
 
-Thanks for helping improve the HEN public documentation. This repository covers the
-documentation website and published documents only.
+Thanks for helping improve the HEN research design documents. This repository
+covers the documentation website and the design documents only.
 
 ## What is welcome
 
-- Corrections to facts, numbers, tables or references in the whitepaper.
-- Translation improvements (English / Chinese).
+- Corrections to reasoning, references, tables or terminology in the design document.
+- Documentation and simulation contributions: worked examples, sensitivity
+  studies, or reproducible simulation results for a proposed mechanism.
 - Accessibility, mobile layout and readability fixes.
 - Broken links, typos and consistency fixes.
-- Security-policy wording improvements (do not include exploit details).
+- Wording improvements to the design-review notes.
 
 ## What is not accepted
 
+- Job applications, maintainer or ownership requests, source-code handover
+  requests, or partnership and cooperation referrals.
 - Price, yield, buyback, listing or investment claims.
-- Changes that contradict the whitepaper's stated principles
-  (no team reserve, no post-genesis privileges, no concealed control).
-- Content that discloses unfixed vulnerabilities or exploitable payloads.
+- Content that presents the design as an implementation, a running network or
+  a deployable product.
 - Promotional content for unrelated projects.
 
 ## Workflow
@@ -25,26 +27,26 @@ documentation website and published documents only.
 2. Fork the repository and create a branch:
    `git checkout -b docs/short-description`
 3. Make focused changes. One topic per pull request.
-4. For factual changes, cite the section or table being corrected and the source.
-5. Open a pull request using the template below.
+4. For factual or design changes, cite the section or table being discussed and
+   the reasoning or reference behind the change.
+5. Open a pull request using the checklist below.
 
 ## Pull request checklist
 
 - [ ] Change is limited to the stated topic.
 - [ ] Links and anchors still resolve.
 - [ ] No new price, yield or investment claims.
+- [ ] No change that presents the design as a deployed system.
 - [ ] Mobile layout checked (narrow viewport).
-- [ ] If a `.docx` changed, the corresponding HTML was updated too.
 
 ## Style
 
-- Documents follow the wording and terminology of whitepaper v2.3.
-- Use "maintainer", not "owner", for project roles.
+- Documents follow the research framing of the design paper.
 - Keep the distinction between **illustrative** code and deployable code explicit.
 - Dates use ISO format (`YYYY-MM-DD`).
 
 ## Review
 
-Documentation changes are reviewed for factual accuracy and consistency with the
-whitepaper. Security-sensitive changes may require review through the private channel
-described in [SECURITY.md](SECURITY.md).
+Documentation changes are reviewed for accuracy, internal consistency and
+research framing. Design-sensitive comments may be routed through the public
+issue tracker.

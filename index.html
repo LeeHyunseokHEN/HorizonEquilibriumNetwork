@@ -5,23 +5,22 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light only">
 <meta name="theme-color" content="#0a2540">
-<title>HEN Documentation — Whitepaper, Security & Deployment</title>
-<meta name="description" content="Horizon Equilibrium Network (HEN) documentation: project whitepaper v2.3, security disclosure, and deployment plan for the public testnet.">
+<title>HEN Research Design — Mechanism Design &amp; Review Notes</title>
+<meta name="description" content="Horizon Equilibrium Network (HEN) research design documents: mechanism design for a hypothetical protocol and design review notes. No implementation, no running network, no token offered.">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%230a2540'/><path d='M18 20v24M46 20v24M18 32h28' stroke='%2338bdf8' stroke-width='5' stroke-linecap='round'/></svg>">
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
 <header class="site-header">
   <div class="wrap header-inner">
-    <a class="brand" href="index.html" aria-label="HEN Documentation">
+    <a class="brand" href="index.html" aria-label="HEN Research Design">
       <span class="brand-mark"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M18 20v24M46 20v24M18 32h28" stroke="currentColor" stroke-width="6" stroke-linecap="round"/></svg></span>
       <span class="brand-text"><strong>HEN</strong><small>Horizon Equilibrium Network</small></span>
     </a>
     <nav class="main-nav" aria-label="Main">
       <a href="index.html" class="active">Home</a>
-      <a href="whitepaper.html" >Whitepaper</a>
-      <a href="security.html" >Security</a>
-      <a href="deployment.html" >Deployment</a>
+      <a href="whitepaper.html" >Mechanism Design</a>
+      <a href="security.html" >Review Notes</a>
     </nav>
   </div>
 </header>
@@ -30,12 +29,12 @@
   <section class="hero">
     <div class="hero-grid" aria-hidden="true"></div>
     <div class="wrap hero-inner">
-      <span class="eyebrow">Documentation Portal</span>
+      <span class="eyebrow">Research Design</span>
       <h1>Horizon Equilibrium Network</h1>
-      <p class="hero-lead">The official project whitepaper and security vulnerability disclosure statement for HEN — a decentralized public chain built for long-term, rule-based operation.</p>
+      <p class="hero-lead">Research design documents for HEN — a hypothetical proof-of-work protocol studied over a long operating horizon. These are design proposals and open questions, not a product.</p>
       <div class="hero-meta">
-        <span class="chip">Whitepaper v2.3</span>
-        <span class="chip">Public draft</span>
+        <span class="chip">Research draft</span>
+        <span class="chip">No implementation</span>
         <span class="chip">MIT licence</span>
       </div>
     </div>
@@ -47,12 +46,11 @@
         <div class="doc-icon" aria-hidden="true">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 3h9l5 5v13H6z"/><path d="M14 3v6h6M9 13h6M9 17h6"/></svg>
         </div>
-        <div class="doc-kicker">Whitepaper · v2.3 · 40+ pages</div>
-        <h2>Blockchain Network and Native Token Issuance</h2>
-        <p>Technical architecture, consensus mechanism, token issuance and economic model, governance framework, contract architecture, parameter boundaries and risk disclosure.</p>
+        <div class="doc-kicker">Research design · draft</div>
+        <h2>Mechanism Design</h2>
+        <p>Network architecture, consensus and behaviour weight, transaction lifecycle, conditional transactions, ordering, parameter control, governance and open questions for a hypothetical protocol.</p>
         <div class="doc-actions">
           <span class="btn btn-primary">Read online</span>
-          <span class="btn btn-ghost" onclick="event.preventDefault();event.stopPropagation();window.location='downloads/HEN-Whitepaper-v2.3-EN.docx'">Download .docx</span>
         </div>
       </a>
 
@@ -60,34 +58,13 @@
         <div class="doc-icon" aria-hidden="true">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg>
         </div>
-        <div class="doc-kicker">Security · English edition</div>
-        <h2>Security Vulnerability Disclosure Statement</h2>
-        <p>Disclosure principles, the information to include in a report, the response and public-disclosure timeline, and the testnet security boundary.</p>
+        <div class="doc-kicker">Document review · English</div>
+        <h2>Design and Documentation Review Notes</h2>
+        <p>How comments on the design and documentation are received, triaged and recorded. No running system is described, so no vulnerability reporting is offered.</p>
         <div class="doc-actions">
           <span class="btn btn-primary">Read online</span>
-          <span class="btn btn-ghost" onclick="event.preventDefault();event.stopPropagation();window.location='downloads/HEN-Security-Vulnerability-Disclosure-EN.docx'">Download .docx</span>
         </div>
       </a>
-
-      <a class="doc-card" href="deployment.html">
-        <div class="doc-icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 4h16v16H4z"/><path d="M8 9h8M8 13h5M8 17h6"/></svg>
-        </div>
-        <div class="doc-kicker">Engineering · v1.0 · 27 pages</div>
-        <h2>Deployment Plan — Public Testnet & Mainnet Candidate</h2>
-        <p>Engineering steps, parameter definitions and acceptance criteria for turning HEN from a design document into an operating network. Covers the halving modification, gates, genesis configuration, contract deployment, monitoring and incident response.</p>
-        <div class="doc-actions">
-          <span class="btn btn-primary">Read online</span>
-          <span class="btn btn-ghost" onclick="event.preventDefault();event.stopPropagation();window.location='downloads/HEN-Deployment-Plan-EN.pdf'">Download PDF</span>
-        </div>
-      </a>
-    </div>
-
-    <div class="info-strip">
-      <div class="info-item"><span class="info-label">Total issuance</span><span class="info-value">1,000,000,000 HEN</span></div>
-      <div class="info-item"><span class="info-label">Max circulating supply</span><span class="info-value">950,000,000 HEN</span></div>
-      <div class="info-item"><span class="info-label">Consensus</span><span class="info-value">PoW + behaviour weight</span></div>
-      <div class="info-item"><span class="info-label">Genesis burn</span><span class="info-value">5% (50M HEN)</span></div>
     </div>
   </section>
 </main>
@@ -95,8 +72,8 @@
 <footer class="site-footer">
   <div class="wrap footer-inner">
     <div class="foot-brand"><strong>HEN</strong> · Horizon Equilibrium Network</div>
-    <p>Released under the MIT licence. Documents are provided for information only and constitute no offer or investment advice.</p>
-    <p class="foot-links"><a href="whitepaper.html">Whitepaper v2.3</a><span>·</span><a href="security.html">Security Disclosure</a><span>·</span><a href="deployment.html">Deployment Plan</a><span>·</span><a href="downloads/HEN-Deployment-Plan-EN.pdf">Download PDF</a></p>
+    <p>Released under the MIT licence. Research design documents only; no implementation, no running network and no token offered.</p>
+    <p class="foot-links"><a href="whitepaper.html">Mechanism Design</a><span>·</span><a href="security.html">Review Notes</a></p>
   </div>
 </footer>
 <script src="assets/app.js"></script>
